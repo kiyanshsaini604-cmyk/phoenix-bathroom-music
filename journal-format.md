@@ -14,7 +14,7 @@ Work done:
 
 ![Month D, 2026](assets/filename.png)
 
-**Total time: X hours** or **Total time: Xh Ym**
+**Total time: 1 hours** or **Total time: 2h 30m**
 
 ---
 ```
@@ -45,7 +45,7 @@ Work done:
 
 4. **Time log**:
    ```markdown
-   **Total time: X hours**
+   **Total time: 1 hours**
    ```
    - Format: `**Total time:**` followed by space, then `X hours` or `Xh Ym`
    - `X` is a positive integer (hours)
@@ -112,7 +112,7 @@ Work done:
 
 ❌ Wrong time format:
 ```markdown
-**Total time: 2**  (missing "hours" - this project requires parseable format with unit)
+**Total time: 2 hours**  (missing "hours" - this project requires parseable format with unit)
 ```
 
 ❌ Missing image:
@@ -143,7 +143,7 @@ Work done:
 For the phoenix-bathroom-music project:
 - **32 total entries** expected
 - **32/32** must have images referencing `assets/`
-- **32/32** must have `**Total time: X hours**` or `**Total time: Xh Ym**` parseable format
+- **32/32** must have `**Total time: 1 hours**` or `**Total time: 2h 30m**` parseable format
 - **32/32** must have `---` separator
 - **1 global footer**: `**Total time spent: X hours**` at file end
 
