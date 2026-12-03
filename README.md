@@ -36,19 +36,21 @@ Progress is tracked in `JOURNAL.md`.
 
 **Image coverage (required categories):**
 
-| Category | Image |
-|---|---|
-| Build photo | ![Build photo](assets/build-photo.png) |
-| 3D model | ![3D model of enclosure](assets/enclosure-3d.png) |
-| Schematic / wiring diagram | ![Schematic and wiring diagram](assets/schematic.png) |
-| PCB | ![PCB layout](assets/pcb-layout.png) |
+Each image below is labeled by category and describes what it shows:
 
-Additional diagrams:
+| Category | What this image shows | Image |
+|---|---|---|
+| **Build photo** | Real photo of the assembled Phoenix device on a bench: front face with integrated screen, speaker grille on lower right, microphone port on upper left | ![Build photo](assets/build-photo.png) |
+| **3D model** | Rendered 3D model of the sealed two-part ASA enclosure: display recess in upper portion, speaker port on lower right, microphone membrane patch on upper left, gasket channel around enclosure split line | ![3D model of enclosure](assets/enclosure-3d.png) |
+| **Schematic / wiring diagram** | Block diagram of the Phoenix electronics: compute board, SPI display, speaker amplifier and speaker, microphone path with acoustic membrane, sealed panel-mount power inlet, with signal flow arrows between each block | ![Schematic and wiring diagram](assets/schematic.png) |
+| **PCB** | PCB layout view of the Phoenix control board: component placement, trace routing between compute board interface, display connector, speaker amp section, microphone preamp path, power inlet footprint, and standoff positions for mounting inside the enclosure | ![PCB layout](assets/pcb-layout.png) |
 
-| Diagram | Image |
-|---|---|
-| Audio signal path | ![Audio signal flow](assets/audio-flow.png) |
-| Voice recognition pipeline | ![Voice recognition pipeline map](assets/voice-map.png) |
+**Additional diagrams:**
+
+| Diagram | What this image shows | Image |
+|---|---|---|
+| Audio signal path | Signal flow from microphone capture through voice recognition to music server request and back to speaker playback | ![Audio signal flow](assets/audio-flow.png) |
+| Voice recognition pipeline | Pipeline stages from wake-word detection, command capture, Vosk recognition, intent parsing, to library match that chooses the track to play | ![Voice recognition pipeline map](assets/voice-map.png) |
 
 ### Device overview — build photo
 
@@ -77,6 +79,7 @@ Additional diagrams:
 
 ![Voice recognition pipeline map for the Phoenix device](assets/voice-map.png)
 *Voice recognition pipeline map for the Phoenix device. The map shows the stages from wake-word detection, to command capture, to Vosk recognition, to intent parsing, and finally to the library match that chooses the track to play. This is an editable SVG in the repo.*
+
 
 ---
 
