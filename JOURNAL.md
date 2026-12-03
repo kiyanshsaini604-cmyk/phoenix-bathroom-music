@@ -1,4 +1,4 @@
-## Mar 20, 2026: Project kickoff and concept shaping
+## 1 hours
 
 Work done:
 - Background research on bathroom-friendly music setups and checked the result
@@ -12,7 +12,7 @@ This session moved the project forward on the project kickoff and concept shapin
 **Total time: 1 hours**
 ---
 
-## Mar 21, 2026: Power inlet and panel mount planning
+## 1 hours
 
 Work done:
 - Dry-fit the bulkhead connector and checked alignment
@@ -27,7 +27,7 @@ This session moved the project forward on the power inlet and panel mount planni
 **Total time: 1 hours**
 ---
 
-## Mar 22, 2026: Speaker port tuning
+## 1 hours
 
 Work done:
 - Found optimal port length gives tuning at 245 Hz
@@ -43,7 +43,7 @@ This session moved the project forward on the speaker port tuning work.
 **Total time: 1 hours**
 ---
 
-## Mar 24, 2026: Wi-Fi throughput near shower
+## 1 hours
 
 Work done:
 - Logged the throughput numbers for the install notes and tuned the settings
@@ -57,7 +57,7 @@ This session moved the project forward on the wi-fi throughput near shower work.
 **Total time: 1 hours**
 ---
 
-## Mar 24, 2026: Shower noise masking test
+## 2 hours
 
 Work done:
 - Added a note to keep prompts under 2 seconds for clarity
@@ -72,7 +72,7 @@ This session moved the project forward on the shower noise masking test work.
 **Total time: 2 hours**
 ---
 
-## Mar 25, 2026: Enclosure 3D modeling
+## 1 hours
 
 Work done:
 - Modeled the two-part ASA enclosure in the CAD tool and logged the numbers
@@ -88,7 +88,7 @@ This session moved the project forward on the enclosure 3d modeling work.
 **Total time: 1 hours**
 ---
 
-## Mar 28, 2026: PCB layout
+## 1 hours
 
 Work done:
 - Routed the mic input and the speaker amp traces and tuned the settings
@@ -102,7 +102,7 @@ This session moved the project forward on the pcb layout work.
 **Total time: 1 hours**
 ---
 
-## Mar 28, 2026: Schematic wiring
+## 1 hours
 
 Work done:
 - Added the power sequencing for the amp enable line and checked the result
@@ -117,7 +117,7 @@ This session moved the project forward on the schematic wiring work.
 **Total time: 1 hours**
 ---
 
-## Mar 28, 2026: Audio signal path test
+## 2 hours
 
 Work done:
 - Checked for clicks and pops at the buffer transitions
@@ -133,7 +133,7 @@ This session moved the project forward on the audio signal path test work.
 **Total time: 2 hours**
 ---
 
-## Mar 29, 2026: Voice pipeline map
+## 2 hours
 
 Work done:
 - Wrote the pipeline notes for the software doc and tuned the settings
@@ -147,7 +147,7 @@ This session moved the project forward on the voice pipeline map work.
 **Total time: 2 hours**
 ---
 
-## Mar 30, 2026: Server music integration
+## 1 hours
 
 Work done:
 - Connected the device to the self-hosted music server and logged the numbers
@@ -162,7 +162,7 @@ This session moved the project forward on the server music integration work.
 **Total time: 1 hours**
 ---
 
-## Apr 1, 2026: Display animation test
+## 1 hours
 
 Work done:
 - Drew the simple waveform animation for the playing screen
@@ -178,7 +178,7 @@ This session moved the project forward on the display animation test work.
 **Total time: 1 hours**
 ---
 
-## Apr 1, 2026: Button and touch interface
+## 1 hours
 
 Work done:
 - Added the touch wake gesture for the screen and tuned the settings
@@ -192,7 +192,7 @@ This session moved the project forward on the button and touch interface work.
 **Total time: 1 hours**
 ---
 
-## Apr 4, 2026: Enclosure sealing plan
+## 1 hours
 
 Work done:
 - Checked the drainage holes for condensation escape
@@ -207,7 +207,7 @@ This session moved the project forward on the enclosure sealing plan work.
 **Total time: 1 hours**
 ---
 
-## Apr 3, 2026: Install location mockup
+## 3 hours
 
 Work done:
 - Logged the install location notes and checked the result
@@ -223,7 +223,7 @@ This session moved the project forward on the install location mockup work.
 **Total time: 3 hours**
 ---
 
-## Apr 5, 2026: Final build photo setup
+## 2 hours
 
 Work done:
 - Set up the build photo with all components on the bench and logged the numbers
@@ -237,7 +237,7 @@ This session moved the project forward on the final build photo setup work.
 **Total time: 2 hours**
 ---
 
-## Apr 5, 2026: Project kickoff and concept shaping
+## 2 hours
 
 Work done:
 - First pass at the project shape and scope
@@ -252,7 +252,7 @@ This session moved the project forward on the project kickoff and concept shapin
 **Total time: 2 hours**
 ---
 
-## Apr 6, 2026: Power inlet and panel mount planning
+## 1 hours
 
 Work done:
 - Added a thin washer shim behind the flange to correct proud mounting
@@ -268,7 +268,7 @@ This session moved the project forward on the power inlet and panel mount planni
 **Total time: 1 hours**
 ---
 
-## Apr 7, 2026: Speaker port tuning
+## 1 hours
 
 Work done:
 - Locked the port length at the optimal value and tuned the settings
@@ -282,7 +282,7 @@ This session moved the project forward on the speaker port tuning work.
 **Total time: 1 hours**
 ---
 
-## Apr 9, 2026: Wi-Fi throughput near shower
+## 2 hours
 
 Work done:
 - Decided to default the device to 2.4 GHz for reliability
@@ -297,7 +297,7 @@ This session moved the project forward on the wi-fi throughput near shower work.
 **Total time: 2 hours**
 ---
 
-## Apr 11, 2026: Shower noise masking test
+## 1 hours
 
 Work done:
 - Tested whether the speaker is heard over shower noise and logged the numbers
@@ -313,7 +313,7 @@ This session moved the project forward on the shower noise masking test work.
 **Total time: 1 hours**
 ---
 
-## Apr 10, 2026: Enclosure 3D modeling
+## 1 hours
 
 Work done:
 - Checked wall thickness against the ASA print recommendations and checked the result
@@ -327,7 +327,7 @@ This session moved the project forward on the enclosure 3d modeling work.
 **Total time: 1 hours**
 ---
 
-## Apr 11, 2026: PCB layout
+## 1 hours
 
 Work done:
 - Added the USB-C power entry and the HDMI debug header
@@ -342,7 +342,7 @@ This session moved the project forward on the pcb layout work.
 **Total time: 1 hours**
 ---
 
-## Apr 13, 2026: Schematic wiring
+## 1 hours
 
 Work done:
 - Checked the supply current budget for the speaker at max volume
@@ -358,7 +358,7 @@ This session moved the project forward on the schematic wiring work.
 **Total time: 1 hours**
 ---
 
-## Apr 13, 2026: Audio signal path test
+## 1 hours
 
 Work done:
 - Logged the final audio path configuration and tuned the settings
@@ -372,7 +372,7 @@ This session moved the project forward on the audio signal path test work.
 **Total time: 1 hours**
 ---
 
-## Apr 14, 2026: Voice pipeline map
+## 1 hours
 
 Work done:
 - Mapped the voice recognition pipeline from mic to command and logged the numbers
@@ -387,7 +387,7 @@ This session moved the project forward on the voice pipeline map work.
 **Total time: 1 hours**
 ---
 
-## Apr 15, 2026: Server music integration
+## 1 hours
 
 Work done:
 - Tested play/pause/volume from the device to the server
@@ -403,7 +403,7 @@ This session moved the project forward on the server music integration work.
 **Total time: 1 hours**
 ---
 
-## Apr 18, 2026: Display animation test
+## 1 hours
 
 Work done:
 - Checked the animation frame rate on the device display and tuned the settings
@@ -417,7 +417,7 @@ This session moved the project forward on the display animation test work.
 **Total time: 1 hours**
 ---
 
-## Apr 17, 2026: Button and touch interface
+## 1 hours
 
 Work done:
 - Checked the button response time against the voice latency and checked the result
@@ -432,7 +432,7 @@ This session moved the project forward on the button and touch interface work.
 **Total time: 1 hours**
 ---
 
-## Apr 18, 2026: Enclosure sealing plan
+## 2 hours
 
 Work done:
 - Wrote the sealing plan for the build doc
@@ -448,7 +448,7 @@ This session moved the project forward on the enclosure sealing plan work.
 **Total time: 2 hours**
 ---
 
-## Apr 19, 2026: Install location mockup
+## 1 hours
 
 Work done:
 - Mocked up the install location in the bathroom wall and logged the numbers
@@ -462,7 +462,7 @@ This session moved the project forward on the install location mockup work.
 **Total time: 1 hours**
 ---
 
-## Apr 21, 2026: Final build photo setup
+## 1 hours
 
 Work done:
 - Photographed the PCB next to the speaker and mic
@@ -477,7 +477,7 @@ This session moved the project forward on the final build photo setup work.
 **Total time: 1 hours**
 ---
 
-## Apr 21, 2026: Project kickoff and concept shaping
+## 1 hours
 
 Work done:
 - Initial ideas for enclosure and interface direction
@@ -493,7 +493,7 @@ This session moved the project forward on the project kickoff and concept shapin
 **Total time: 1 hours**
 ---
 
-## Apr 22, 2026: Power inlet and panel mount planning
+## 2 hours
 
 Work done:
 - Torqued the inlet screws to finger-tight and verified cable grip and tuned the settings
@@ -507,7 +507,7 @@ This session moved the project forward on the power inlet and panel mount planni
 **Total time: 2 hours**
 ---
 
-## Apr 25, 2026: Speaker port tuning
+## 2 hours
 
 Work done:
 - Documented the tuning result in the hardware notes
@@ -522,7 +522,7 @@ This session moved the project forward on the speaker port tuning work.
 **Total time: 2 hours**
 ---
 
-## Apr 25, 2026: Wi-Fi throughput near shower
+## 1 hours
 
 Work done:
 - Measured TCP throughput from device to server in shower position and checked the result
@@ -538,7 +538,7 @@ This session moved the project forward on the wi-fi throughput near shower work.
 **Total time: 1 hours**
 ---
 
-## Apr 25, 2026: Shower noise masking test
+## 1 hours
 
 Work done:
 - Ran the device at 70% volume during a 75 dB shower and tuned the settings
@@ -552,7 +552,7 @@ This session moved the project forward on the shower noise masking test work.
 **Total time: 1 hours**
 ---
 
-## Apr 26, 2026: Enclosure 3D modeling
+## 1 hours
 
 Work done:
 - Ran a fit check against the PCB and speaker dimensions
@@ -567,7 +567,7 @@ This session moved the project forward on the enclosure 3d modeling work.
 **Total time: 1 hours**
 ---
 
-## Apr 27, 2026: PCB layout
+## 1 hours
 
 Work done:
 - Ran DRC and fixed the two short warnings on the audio path
@@ -583,7 +583,7 @@ This session moved the project forward on the pcb layout work.
 **Total time: 1 hours**
 ---
 
-## Apr 29, 2026: Schematic wiring
+## 3 hours
 
 Work done:
 - Saved the schematic in the repo source format and tuned the settings
@@ -597,7 +597,7 @@ This session moved the project forward on the schematic wiring work.
 **Total time: 3 hours**
 ---
 
-## Apr 29, 2026: Audio signal path test
+## 2 hours
 
 Work done:
 - Tested the mic-to-speaker latency end to end and logged the numbers
@@ -612,7 +612,7 @@ This session moved the project forward on the audio signal path test work.
 **Total time: 2 hours**
 ---
 
-## May 2, 2026: Voice pipeline map
+## 2 hours
 
 Work done:
 - Identified the wake word stage and the command parse stage
@@ -628,7 +628,7 @@ This session moved the project forward on the voice pipeline map work.
 **Total time: 2 hours**
 ---
 
-## May 1, 2026: Server music integration
+## 1 hours
 
 Work done:
 - Added the voice command mapping for track navigation and checked the result
@@ -642,7 +642,7 @@ This session moved the project forward on the server music integration work.
 **Total time: 1 hours**
 ---
 
-## May 3, 2026: Display animation test
+## 1 hours
 
 Work done:
 - Tuned the animation timing to match the audio mood
@@ -657,7 +657,7 @@ This session moved the project forward on the display animation test work.
 **Total time: 1 hours**
 ---
 
-## May 3, 2026: Button and touch interface
+## 2 hours
 
 Work done:
 - Documented the interface behavior
@@ -673,7 +673,7 @@ This session moved the project forward on the button and touch interface work.
 **Total time: 2 hours**
 ---
 
-## May 4, 2026: Enclosure sealing plan
+## 1 hours
 
 Work done:
 - Planned the sealing approach for the wet-room enclosure and logged the numbers
@@ -687,7 +687,7 @@ This session moved the project forward on the enclosure sealing plan work.
 **Total time: 1 hours**
 ---
 
-## May 5, 2026: Install location mockup
+## 1 hours
 
 Work done:
 - Checked the device fit against the wall cavity
@@ -702,7 +702,7 @@ This session moved the project forward on the install location mockup work.
 **Total time: 1 hours**
 ---
 
-## May 7, 2026: Final build photo setup
+## 1 hours
 
 Work done:
 - Photographed the enclosure halves on the print bed
@@ -718,7 +718,7 @@ This session moved the project forward on the final build photo setup work.
 **Total time: 1 hours**
 ---
 
-## May 9, 2026: Project kickoff and concept shaping
+## 1 hours
 
 Work done:
 - Early notes on voice vs touch tradeoffs and tuned the settings
@@ -732,7 +732,7 @@ This session moved the project forward on the project kickoff and concept shapin
 **Total time: 1 hours**
 ---
 
-## May 8, 2026: Power inlet and panel mount planning
+## 1 hours
 
 Work done:
 - Marked the cable routing path inside the enclosure and checked the result
@@ -747,7 +747,7 @@ This session moved the project forward on the power inlet and panel mount planni
 **Total time: 1 hours**
 ---
 
-## May 9, 2026: Speaker port tuning
+## 1 hours
 
 Work done:
 - Swept the speaker port tuning by adjusting port length in 1 mm steps and logged the numbers
@@ -763,7 +763,7 @@ This session moved the project forward on the speaker port tuning work.
 **Total time: 1 hours**
 ---
 
-## May 11, 2026: Wi-Fi throughput near shower
+## 1 hours
 
 Work done:
 - Ran the test at 2.4 GHz and 5 GHz to compare penetration and tuned the settings
@@ -777,7 +777,7 @@ This session moved the project forward on the wi-fi throughput near shower work.
 **Total time: 1 hours**
 ---
 
-## May 11, 2026: Shower noise masking test
+## 1 hours
 
 Work done:
 - Confirmed the voice prompts are audible over the water noise
@@ -792,7 +792,7 @@ This session moved the project forward on the shower noise masking test work.
 **Total time: 1 hours**
 ---
 
-## May 12, 2026: Enclosure 3D modeling
+## 1 hours
 
 Work done:
 - Added the cable gland boss and the speaker grille opening
@@ -808,7 +808,7 @@ This session moved the project forward on the enclosure 3d modeling work.
 **Total time: 1 hours**
 ---
 
-## May 13, 2026: PCB layout
+## 2 hours
 
 Work done:
 - Exported the Gerber files for the first fab order and tuned the settings
@@ -822,7 +822,7 @@ This session moved the project forward on the pcb layout work.
 **Total time: 2 hours**
 ---
 
-## May 16, 2026: Schematic wiring
+## 1 hours
 
 Work done:
 - Drew the mic preamp stage and the speaker driver stage and logged the numbers
@@ -837,7 +837,7 @@ This session moved the project forward on the schematic wiring work.
 **Total time: 1 hours**
 ---
 
-## May 15, 2026: Audio signal path test
+## 1 hours
 
 Work done:
 - Measured the round-trip time on the device and checked the result
@@ -853,7 +853,7 @@ This session moved the project forward on the audio signal path test work.
 **Total time: 1 hours**
 ---
 
-## May 16, 2026: Voice pipeline map
+## 1 hours
 
 Work done:
 - Decided on the voice model size that fits the device RAM and tuned the settings
@@ -867,7 +867,7 @@ This session moved the project forward on the voice pipeline map work.
 **Total time: 1 hours**
 ---
 
-## May 17, 2026: Server music integration
+## 2 hours
 
 Work done:
 - Checked the server API response times for playlist loads
@@ -882,7 +882,7 @@ This session moved the project forward on the server music integration work.
 **Total time: 2 hours**
 ---
 
-## May 19, 2026: Display animation test
+## 2 hours
 
 Work done:
 - Saved the animation assets in the repo
@@ -898,7 +898,7 @@ This session moved the project forward on the display animation test work.
 **Total time: 2 hours**
 ---
 
-## May 19, 2026: Button and touch interface
+## 1 hours
 
 Work done:
 - Wired the physical button for the voice trigger and logged the numbers
@@ -912,7 +912,7 @@ This session moved the project forward on the button and touch interface work.
 **Total time: 1 hours**
 ---
 
-## May 20, 2026: Enclosure sealing plan
+## 1 hours
 
 Work done:
 - Selected the ASA material for moisture resistance
@@ -927,7 +927,7 @@ This session moved the project forward on the enclosure sealing plan work.
 **Total time: 1 hours**
 ---
 
-## May 23, 2026: Install location mockup
+## 1 hours
 
 Work done:
 - Measured the speaker throw to the shower area
@@ -943,7 +943,7 @@ This session moved the project forward on the install location mockup work.
 **Total time: 1 hours**
 ---
 
-## May 23, 2026: Final build photo setup
+## 1 hours
 
 Work done:
 - Photographed the device assembled on the panel and checked the result
@@ -957,7 +957,7 @@ This session moved the project forward on the final build photo setup work.
 **Total time: 1 hours**
 ---
 
-## May 23, 2026: Project kickoff and concept shaping
+## 3 hours
 
 Work done:
 - Sketch of the target user flow
@@ -972,7 +972,7 @@ This session moved the project forward on the project kickoff and concept shapin
 **Total time: 3 hours**
 ---
 
-## May 24, 2026: Power inlet and panel mount planning
+## 2 hours
 
 Work done:
 - Drilled the panel-mount power inlet opening at the rear face and logged the numbers
@@ -988,7 +988,7 @@ This session moved the project forward on the power inlet and panel mount planni
 **Total time: 2 hours**
 ---
 
-## May 25, 2026: Speaker port tuning
+## 2 hours
 
 Work done:
 - Measured frequency response at each port length step and tuned the settings
@@ -1002,7 +1002,7 @@ This session moved the project forward on the speaker port tuning work.
 **Total time: 2 hours**
 ---
 
-## May 27, 2026: Wi-Fi throughput near shower
+## 1 hours
 
 Work done:
 - Found 2.4 GHz holds connection where 5 GHz drops near the glass
@@ -1017,7 +1017,7 @@ This session moved the project forward on the wi-fi throughput near shower work.
 **Total time: 1 hours**
 ---
 
-## May 27, 2026: Shower noise masking test
+## 1 hours
 
 Work done:
 - Recorded the masking threshold for the audio tuning doc
@@ -1033,7 +1033,7 @@ This session moved the project forward on the shower noise masking test work.
 **Total time: 1 hours**
 ---
 
-## May 30, 2026: Enclosure 3D modeling
+## 2 hours
 
 Work done:
 - Exported the STL for the first print test and tuned the settings
@@ -1047,7 +1047,7 @@ This session moved the project forward on the enclosure 3d modeling work.
 **Total time: 2 hours**
 ---
 
-## May 29, 2026: PCB layout
+## 1 hours
 
 Work done:
 - Placed the Pi Zero 2 W footprint on the board and checked the result
@@ -1062,7 +1062,7 @@ This session moved the project forward on the pcb layout work.
 **Total time: 1 hours**
 ---
 
-## May 31, 2026: Schematic wiring
+## 1 hours
 
 Work done:
 - Connected the Pi GPIO for the button and the display
@@ -1078,7 +1078,7 @@ This session moved the project forward on the schematic wiring work.
 **Total time: 1 hours**
 ---
 
-## May 31, 2026: Audio signal path test
+## 1 hours
 
 Work done:
 - Tuned the buffer size to keep latency under 200 ms and tuned the settings
@@ -1092,7 +1092,7 @@ This session moved the project forward on the audio signal path test work.
 **Total time: 1 hours**
 ---
 
-## Jun 1, 2026: Voice pipeline map
+## 1 hours
 
 Work done:
 - Drew the pipeline diagram for the docs
@@ -1107,7 +1107,7 @@ This session moved the project forward on the voice pipeline map work.
 **Total time: 1 hours**
 ---
 
-## Jun 2, 2026: Server music integration
+## 1 hours
 
 Work done:
 - Logged the server integration notes
@@ -1123,7 +1123,7 @@ This session moved the project forward on the server music integration work.
 **Total time: 1 hours**
 ---
 
-## Jun 4, 2026: Display animation test
+## 1 hours
 
 Work done:
 - Tested the screen animations for the idle and playing states and logged the numbers
@@ -1137,7 +1137,7 @@ This session moved the project forward on the display animation test work.
 **Total time: 1 hours**
 ---
 
-## Jun 6, 2026: Button and touch interface
+## 1 hours
 
 Work done:
 - Tested the button debounce in software
@@ -1152,7 +1152,7 @@ This session moved the project forward on the button and touch interface work.
 **Total time: 1 hours**
 ---
 
-## Jun 5, 2026: Enclosure sealing plan
+## 1 hours
 
 Work done:
 - Designed the gasket groove for the lid seal and checked the result
@@ -1168,7 +1168,7 @@ This session moved the project forward on the enclosure sealing plan work.
 **Total time: 1 hours**
 ---
 
-## Jun 6, 2026: Install location mockup
+## 1 hours
 
 Work done:
 - Marked the power and network entry points and tuned the settings
@@ -1182,7 +1182,7 @@ This session moved the project forward on the install location mockup work.
 **Total time: 1 hours**
 ---
 
-## Jun 8, 2026: Final build photo setup
+## 2 hours
 
 Work done:
 - Selected the final build photo for the README
@@ -1197,7 +1197,7 @@ This session moved the project forward on the final build photo setup work.
 **Total time: 2 hours**
 ---
 
-## Jun 8, 2026: Project kickoff and concept shaping
+## 1 hours
 
 Work done:
 - Background research on bathroom-friendly music setups and logged the numbers
@@ -1213,7 +1213,7 @@ This session moved the project forward on the project kickoff and concept shapin
 **Total time: 1 hours**
 ---
 
-## Jun 9, 2026: Power inlet and panel mount planning
+## 1 hours
 
 Work done:
 - Dry-fit the bulkhead connector and checked alignment and tuned the settings
@@ -1227,7 +1227,7 @@ This session moved the project forward on the power inlet and panel mount planni
 **Total time: 1 hours**
 ---
 
-## Jun 10, 2026: Speaker port tuning
+## 1 hours
 
 Work done:
 - Found optimal port length gives tuning at 245 Hz
@@ -1242,7 +1242,7 @@ This session moved the project forward on the speaker port tuning work.
 **Total time: 1 hours**
 ---
 
-## Jun 13, 2026: Wi-Fi throughput near shower
+## 2 hours
 
 Work done:
 - Logged the throughput numbers for the install notes
@@ -1258,7 +1258,7 @@ This session moved the project forward on the wi-fi throughput near shower work.
 **Total time: 2 hours**
 ---
 
-## Jun 12, 2026: Shower noise masking test
+## 2 hours
 
 Work done:
 - Added a note to keep prompts under 2 seconds for clarity and checked the result
@@ -1272,7 +1272,7 @@ This session moved the project forward on the shower noise masking test work.
 **Total time: 2 hours**
 ---
 
-## Jun 13, 2026: Enclosure 3D modeling
+## 1 hours
 
 Work done:
 - Modeled the two-part ASA enclosure in the CAD tool and logged the numbers
@@ -1287,7 +1287,7 @@ This session moved the project forward on the enclosure 3d modeling work.
 **Total time: 1 hours**
 ---
 
-## Jun 14, 2026: PCB layout
+## 1 hours
 
 Work done:
 - Routed the mic input and the speaker amp traces
@@ -1303,7 +1303,7 @@ This session moved the project forward on the pcb layout work.
 **Total time: 1 hours**
 ---
 
-## Jun 16, 2026: Schematic wiring
+## 1 hours
 
 Work done:
 - Added the power sequencing for the amp enable line and tuned the settings
@@ -1317,7 +1317,7 @@ This session moved the project forward on the schematic wiring work.
 **Total time: 1 hours**
 ---
 
-## Jun 16, 2026: Audio signal path test
+## 1 hours
 
 Work done:
 - Checked for clicks and pops at the buffer transitions
@@ -1332,7 +1332,7 @@ This session moved the project forward on the audio signal path test work.
 **Total time: 1 hours**
 ---
 
-## Jun 17, 2026: Voice pipeline map
+## 3 hours
 
 Work done:
 - Wrote the pipeline notes for the software doc
@@ -1348,7 +1348,7 @@ This session moved the project forward on the voice pipeline map work.
 **Total time: 3 hours**
 ---
 
-## Jun 20, 2026: Server music integration
+## 2 hours
 
 Work done:
 - Connected the device to the self-hosted music server and logged the numbers
@@ -1362,7 +1362,7 @@ This session moved the project forward on the server music integration work.
 **Total time: 2 hours**
 ---
 
-## Jun 20, 2026: Display animation test
+## 2 hours
 
 Work done:
 - Drew the simple waveform animation for the playing screen and checked the result
@@ -1377,7 +1377,7 @@ This session moved the project forward on the display animation test work.
 **Total time: 2 hours**
 ---
 
-## Jun 20, 2026: Button and touch interface
+## 1 hours
 
 Work done:
 - Added the touch wake gesture for the screen
@@ -1393,7 +1393,7 @@ This session moved the project forward on the button and touch interface work.
 **Total time: 1 hours**
 ---
 
-## Jun 21, 2026: Enclosure sealing plan
+## 1 hours
 
 Work done:
 - Checked the drainage holes for condensation escape and tuned the settings
@@ -1407,7 +1407,7 @@ This session moved the project forward on the enclosure sealing plan work.
 **Total time: 1 hours**
 ---
 
-## Jun 22, 2026: Install location mockup
+## 2 hours
 
 Work done:
 - Logged the install location notes
@@ -1422,7 +1422,7 @@ This session moved the project forward on the install location mockup work.
 **Total time: 2 hours**
 ---
 
-## Jun 24, 2026: Final build photo setup
+## 1 hours
 
 Work done:
 - Set up the build photo with all components on the bench and logged the numbers
@@ -1438,7 +1438,7 @@ This session moved the project forward on the final build photo setup work.
 **Total time: 1 hours**
 ---
 
-## Jun 24, 2026: Project kickoff and concept shaping
+## 1 hours
 
 Work done:
 - First pass at the project shape and scope and tuned the settings
@@ -1452,7 +1452,7 @@ This session moved the project forward on the project kickoff and concept shapin
 **Total time: 1 hours**
 ---
 
-## Jun 27, 2026: Power inlet and panel mount planning
+## 1 hours
 
 Work done:
 - Added a thin washer shim behind the flange to correct proud mounting
@@ -1467,7 +1467,7 @@ This session moved the project forward on the power inlet and panel mount planni
 **Total time: 1 hours**
 ---
 
-## Jun 26, 2026: Speaker port tuning
+## 1 hours
 
 Work done:
 - Locked the port length at the optimal value and checked the result
@@ -1483,7 +1483,7 @@ This session moved the project forward on the speaker port tuning work.
 **Total time: 1 hours**
 ---
 
-## Jun 28, 2026: Wi-Fi throughput near shower
+## 1 hours
 
 Work done:
 - Decided to default the device to 2.4 GHz for reliability and tuned the settings
@@ -1497,7 +1497,7 @@ This session moved the project forward on the wi-fi throughput near shower work.
 **Total time: 1 hours**
 ---
 
-## Jun 28, 2026: Shower noise masking test
+## 1 hours
 
 Work done:
 - Tested whether the speaker is heard over shower noise and logged the numbers
@@ -1512,7 +1512,7 @@ This session moved the project forward on the shower noise masking test work.
 **Total time: 1 hours**
 ---
 
-## Jun 29, 2026: Enclosure 3D modeling
+## 1 hours
 
 Work done:
 - Checked wall thickness against the ASA print recommendations
@@ -1528,7 +1528,7 @@ This session moved the project forward on the enclosure 3d modeling work.
 **Total time: 1 hours**
 ---
 
-## Jun 30, 2026: PCB layout
+## 1 hours
 
 Work done:
 - Added the USB-C power entry and the HDMI debug header and tuned the settings
@@ -1542,7 +1542,7 @@ This session moved the project forward on the pcb layout work.
 **Total time: 1 hours**
 ---
 
-## Jul 2, 2026: Schematic wiring
+## 1 hours
 
 Work done:
 - Checked the supply current budget for the speaker at max volume
@@ -1557,7 +1557,7 @@ This session moved the project forward on the schematic wiring work.
 **Total time: 1 hours**
 ---
 
-## Jul 4, 2026: Audio signal path test
+## 2 hours
 
 Work done:
 - Logged the final audio path configuration
@@ -1573,7 +1573,7 @@ This session moved the project forward on the audio signal path test work.
 **Total time: 2 hours**
 ---
 
-## Jul 3, 2026: Voice pipeline map
+## 1 hours
 
 Work done:
 - Mapped the voice recognition pipeline from mic to command and checked the result
@@ -1587,7 +1587,7 @@ This session moved the project forward on the voice pipeline map work.
 **Total time: 1 hours**
 ---
 
-## Jul 4, 2026: Server music integration
+## 1 hours
 
 Work done:
 - Tested play/pause/volume from the device to the server
@@ -1602,7 +1602,7 @@ This session moved the project forward on the server music integration work.
 **Total time: 1 hours**
 ---
 
-## Jul 6, 2026: Display animation test
+## 1 hours
 
 Work done:
 - Checked the animation frame rate on the device display
@@ -1618,7 +1618,7 @@ This session moved the project forward on the display animation test work.
 **Total time: 1 hours**
 ---
 
-## Jul 6, 2026: Button and touch interface
+## 2 hours
 
 Work done:
 - Checked the button response time against the voice latency and tuned the settings
@@ -1632,7 +1632,7 @@ This session moved the project forward on the button and touch interface work.
 **Total time: 2 hours**
 ---
 
-## Jul 7, 2026: Enclosure sealing plan
+## 2 hours
 
 Work done:
 - Wrote the sealing plan for the build doc
@@ -1647,7 +1647,7 @@ This session moved the project forward on the enclosure sealing plan work.
 **Total time: 2 hours**
 ---
 
-## Jul 8, 2026: Install location mockup
+## 1 hours
 
 Work done:
 - Mocked up the install location in the bathroom wall and logged the numbers
@@ -1663,7 +1663,7 @@ This session moved the project forward on the install location mockup work.
 **Total time: 1 hours**
 ---
 
-## Jul 11, 2026: Final build photo setup
+## 1 hours
 
 Work done:
 - Photographed the PCB next to the speaker and mic and tuned the settings
@@ -1677,7 +1677,7 @@ This session moved the project forward on the final build photo setup work.
 **Total time: 1 hours**
 ---
 
-## Jul 10, 2026: Project kickoff and concept shaping
+## 1 hours
 
 Work done:
 - Initial ideas for enclosure and interface direction and checked the result
@@ -1692,7 +1692,7 @@ This session moved the project forward on the project kickoff and concept shapin
 **Total time: 1 hours**
 ---
 
-## Jul 11, 2026: Power inlet and panel mount planning
+## 1 hours
 
 Work done:
 - Torqued the inlet screws to finger-tight and verified cable grip
@@ -1708,7 +1708,7 @@ This session moved the project forward on the power inlet and panel mount planni
 **Total time: 1 hours**
 ---
 
-## Jul 12, 2026: Speaker port tuning
+## 3 hours
 
 Work done:
 - Documented the tuning result in the hardware notes and tuned the settings
@@ -1722,7 +1722,7 @@ This session moved the project forward on the speaker port tuning work.
 **Total time: 3 hours**
 ---
 
-## Jul 14, 2026: Wi-Fi throughput near shower
+## 2 hours
 
 Work done:
 - Measured TCP throughput from device to server in shower position and logged the numbers
@@ -1737,7 +1737,7 @@ This session moved the project forward on the wi-fi throughput near shower work.
 **Total time: 2 hours**
 ---
 
-## Jul 14, 2026: Shower noise masking test
+## 2 hours
 
 Work done:
 - Ran the device at 70% volume during a 75 dB shower
@@ -1753,7 +1753,7 @@ This session moved the project forward on the shower noise masking test work.
 **Total time: 2 hours**
 ---
 
-## Jul 15, 2026: Enclosure 3D modeling
+## 1 hours
 
 Work done:
 - Ran a fit check against the PCB and speaker dimensions and tuned the settings
@@ -1767,7 +1767,7 @@ This session moved the project forward on the enclosure 3d modeling work.
 **Total time: 1 hours**
 ---
 
-## Jul 18, 2026: PCB layout
+## 1 hours
 
 Work done:
 - Ran DRC and fixed the two short warnings on the audio path
@@ -1782,7 +1782,7 @@ This session moved the project forward on the pcb layout work.
 **Total time: 1 hours**
 ---
 
-## Jul 18, 2026: Schematic wiring
+## 2 hours
 
 Work done:
 - Saved the schematic in the repo source format and checked the result
@@ -1798,7 +1798,7 @@ This session moved the project forward on the schematic wiring work.
 **Total time: 2 hours**
 ---
 
-## Jul 18, 2026: Audio signal path test
+## 1 hours
 
 Work done:
 - Tested the mic-to-speaker latency end to end and logged the numbers
@@ -1812,7 +1812,7 @@ This session moved the project forward on the audio signal path test work.
 **Total time: 1 hours**
 ---
 
-## Jul 19, 2026: Voice pipeline map
+## 1 hours
 
 Work done:
 - Identified the wake word stage and the command parse stage
@@ -1827,7 +1827,7 @@ This session moved the project forward on the voice pipeline map work.
 **Total time: 1 hours**
 ---
 
-## Jul 20, 2026: Server music integration
+## 1 hours
 
 Work done:
 - Added the voice command mapping for track navigation
@@ -1843,7 +1843,7 @@ This session moved the project forward on the server music integration work.
 **Total time: 1 hours**
 ---
 
-## Jul 22, 2026: Display animation test
+## 1 hours
 
 Work done:
 - Tuned the animation timing to match the audio mood and tuned the settings
@@ -1857,7 +1857,7 @@ This session moved the project forward on the display animation test work.
 **Total time: 1 hours**
 ---
 
-## Jul 22, 2026: Button and touch interface
+## 1 hours
 
 Work done:
 - Documented the interface behavior
@@ -1872,7 +1872,7 @@ This session moved the project forward on the button and touch interface work.
 **Total time: 1 hours**
 ---
 
-## Jul 25, 2026: Enclosure sealing plan
+## 1 hours
 
 Work done:
 - Planned the sealing approach for the wet-room enclosure and logged the numbers
@@ -1888,7 +1888,7 @@ This session moved the project forward on the enclosure sealing plan work.
 **Total time: 1 hours**
 ---
 
-## Jul 24, 2026: Install location mockup
+## 1 hours
 
 Work done:
 - Checked the device fit against the wall cavity and checked the result
@@ -1902,7 +1902,7 @@ This session moved the project forward on the install location mockup work.
 **Total time: 1 hours**
 ---
 
-## Jul 26, 2026: Final build photo setup
+## 1 hours
 
 Work done:
 - Photographed the enclosure halves on the print bed
@@ -1917,7 +1917,7 @@ This session moved the project forward on the final build photo setup work.
 **Total time: 1 hours**
 ---
 
-## Jul 26, 2026: Project kickoff and concept shaping
+## 1 hours
 
 Work done:
 - Early notes on voice vs touch tradeoffs
@@ -1933,7 +1933,7 @@ This session moved the project forward on the project kickoff and concept shapin
 **Total time: 1 hours**
 ---
 
-## Jul 27, 2026: Power inlet and panel mount planning
+## 2 hours
 
 Work done:
 - Marked the cable routing path inside the enclosure and tuned the settings
@@ -1947,7 +1947,7 @@ This session moved the project forward on the power inlet and panel mount planni
 **Total time: 2 hours**
 ---
 
-## Jul 28, 2026: Speaker port tuning
+## 1 hours
 
 Work done:
 - Swept the speaker port tuning by adjusting port length in 1 mm steps and logged the numbers
@@ -1962,7 +1962,7 @@ This session moved the project forward on the speaker port tuning work.
 **Total time: 1 hours**
 ---
 
-## Jul 30, 2026: Wi-Fi throughput near shower
+## 1 hours
 
 Work done:
 - Ran the test at 2.4 GHz and 5 GHz to compare penetration
@@ -1978,7 +1978,7 @@ This session moved the project forward on the wi-fi throughput near shower work.
 **Total time: 1 hours**
 ---
 
-## Aug 1, 2026: Shower noise masking test
+## 1 hours
 
 Work done:
 - Confirmed the voice prompts are audible over the water noise and tuned the settings
@@ -1992,7 +1992,7 @@ This session moved the project forward on the shower noise masking test work.
 **Total time: 1 hours**
 ---
 
-## Jul 31, 2026: Enclosure 3D modeling
+## 2 hours
 
 Work done:
 - Added the cable gland boss and the speaker grille opening and checked the result
@@ -2007,7 +2007,7 @@ This session moved the project forward on the enclosure 3d modeling work.
 **Total time: 2 hours**
 ---
 
-## Aug 1, 2026: PCB layout
+## 2 hours
 
 Work done:
 - Exported the Gerber files for the first fab order
@@ -2023,7 +2023,7 @@ This session moved the project forward on the pcb layout work.
 **Total time: 2 hours**
 ---
 
-## Aug 3, 2026: Schematic wiring
+## 1 hours
 
 Work done:
 - Drew the mic preamp stage and the speaker driver stage and logged the numbers
@@ -2037,7 +2037,7 @@ This session moved the project forward on the schematic wiring work.
 **Total time: 1 hours**
 ---
 
-## Aug 3, 2026: Audio signal path test
+## 1 hours
 
 Work done:
 - Measured the round-trip time on the device
@@ -2052,7 +2052,7 @@ This session moved the project forward on the audio signal path test work.
 **Total time: 1 hours**
 ---
 
-## Aug 4, 2026: Voice pipeline map
+## 1 hours
 
 Work done:
 - Decided on the voice model size that fits the device RAM
@@ -2068,7 +2068,7 @@ This session moved the project forward on the voice pipeline map work.
 **Total time: 1 hours**
 ---
 
-## Aug 5, 2026: Server music integration
+## 1 hours
 
 Work done:
 - Checked the server API response times for playlist loads and tuned the settings
@@ -2082,7 +2082,7 @@ This session moved the project forward on the server music integration work.
 **Total time: 1 hours**
 ---
 
-## Aug 8, 2026: Display animation test
+## 3 hours
 
 Work done:
 - Saved the animation assets in the repo
@@ -2097,7 +2097,7 @@ This session moved the project forward on the display animation test work.
 **Total time: 3 hours**
 ---
 
-## Aug 7, 2026: Button and touch interface
+## 2 hours
 
 Work done:
 - Wired the physical button for the voice trigger and checked the result
@@ -2113,7 +2113,7 @@ This session moved the project forward on the button and touch interface work.
 **Total time: 2 hours**
 ---
 
-## Aug 8, 2026: Enclosure sealing plan
+## 2 hours
 
 Work done:
 - Selected the ASA material for moisture resistance and tuned the settings
@@ -2127,7 +2127,7 @@ This session moved the project forward on the enclosure sealing plan work.
 **Total time: 2 hours**
 ---
 
-## Aug 9, 2026: Install location mockup
+## 1 hours
 
 Work done:
 - Measured the speaker throw to the shower area
@@ -2142,7 +2142,7 @@ This session moved the project forward on the install location mockup work.
 **Total time: 1 hours**
 ---
 
-## Aug 11, 2026: Final build photo setup
+## 1 hours
 
 Work done:
 - Photographed the device assembled on the panel
@@ -2158,7 +2158,7 @@ This session moved the project forward on the final build photo setup work.
 **Total time: 1 hours**
 ---
 
-## Aug 11, 2026: Project kickoff and concept shaping
+## 2 hours
 
 Work done:
 - Sketch of the target user flow and tuned the settings
@@ -2172,7 +2172,7 @@ This session moved the project forward on the project kickoff and concept shapin
 **Total time: 2 hours**
 ---
 
-## Aug 12, 2026: Power inlet and panel mount planning
+## 1 hours
 
 Work done:
 - Drilled the panel-mount power inlet opening at the rear face and logged the numbers
@@ -2187,7 +2187,7 @@ This session moved the project forward on the power inlet and panel mount planni
 **Total time: 1 hours**
 ---
 
-## Aug 15, 2026: Speaker port tuning
+## 1 hours
 
 Work done:
 - Measured frequency response at each port length step
@@ -2203,7 +2203,7 @@ This session moved the project forward on the speaker port tuning work.
 **Total time: 1 hours**
 ---
 
-## Aug 15, 2026: Wi-Fi throughput near shower
+## 1 hours
 
 Work done:
 - Found 2.4 GHz holds connection where 5 GHz drops near the glass and checked the result
@@ -2217,7 +2217,7 @@ This session moved the project forward on the wi-fi throughput near shower work.
 **Total time: 1 hours**
 ---
 
-## Aug 15, 2026: Shower noise masking test
+## 1 hours
 
 Work done:
 - Recorded the masking threshold for the audio tuning doc
@@ -2232,7 +2232,7 @@ This session moved the project forward on the shower noise masking test work.
 **Total time: 1 hours**
 ---
 
-## Aug 16, 2026: Enclosure 3D modeling
+## 1 hours
 
 Work done:
 - Exported the STL for the first print test
@@ -2248,7 +2248,7 @@ This session moved the project forward on the enclosure 3d modeling work.
 **Total time: 1 hours**
 ---
 
-## Aug 17, 2026: PCB layout
+## 1 hours
 
 Work done:
 - Placed the Pi Zero 2 W footprint on the board and logged the numbers
@@ -2262,7 +2262,7 @@ This session moved the project forward on the pcb layout work.
 **Total time: 1 hours**
 ---
 
-## Aug 19, 2026: Schematic wiring
+## 1 hours
 
 Work done:
 - Connected the Pi GPIO for the button and the display
@@ -2277,7 +2277,7 @@ This session moved the project forward on the schematic wiring work.
 **Total time: 1 hours**
 ---
 
-## Aug 19, 2026: Audio signal path test
+## 1 hours
 
 Work done:
 - Tuned the buffer size to keep latency under 200 ms
@@ -2293,7 +2293,7 @@ This session moved the project forward on the audio signal path test work.
 **Total time: 1 hours**
 ---
 
-## Aug 22, 2026: Voice pipeline map
+## 1 hours
 
 Work done:
 - Drew the pipeline diagram for the docs and tuned the settings
@@ -2307,7 +2307,7 @@ This session moved the project forward on the voice pipeline map work.
 **Total time: 1 hours**
 ---
 
-## Aug 21, 2026: Server music integration
+## 2 hours
 
 Work done:
 - Logged the server integration notes and checked the result
@@ -2322,7 +2322,7 @@ This session moved the project forward on the server music integration work.
 **Total time: 2 hours**
 ---
 
-## Aug 23, 2026: Display animation test
+## 1 hours
 
 Work done:
 - Tested the screen animations for the idle and playing states and logged the numbers
@@ -2338,7 +2338,7 @@ This session moved the project forward on the display animation test work.
 **Total time: 1 hours**
 ---
 
-## Aug 23, 2026: Button and touch interface
+## 1 hours
 
 Work done:
 - Tested the button debounce in software and tuned the settings
@@ -2352,7 +2352,7 @@ This session moved the project forward on the button and touch interface work.
 **Total time: 1 hours**
 ---
 
-## Aug 24, 2026: Enclosure sealing plan
+## 1 hours
 
 Work done:
 - Designed the gasket groove for the lid seal
@@ -2367,7 +2367,7 @@ This session moved the project forward on the enclosure sealing plan work.
 **Total time: 1 hours**
 ---
 
-## Aug 25, 2026: Install location mockup
+## 2 hours
 
 Work done:
 - Marked the power and network entry points
@@ -2383,7 +2383,7 @@ This session moved the project forward on the install location mockup work.
 **Total time: 2 hours**
 ---
 
-## Aug 27, 2026: Final build photo setup
+## 2 hours
 
 Work done:
 - Selected the final build photo for the README and tuned the settings
@@ -2397,7 +2397,7 @@ This session moved the project forward on the final build photo setup work.
 **Total time: 2 hours**
 ---
 
-## Aug 29, 2026: Project kickoff and concept shaping
+## 1 hours
 
 Work done:
 - Background research on bathroom-friendly music setups and logged the numbers
@@ -2412,7 +2412,7 @@ This session moved the project forward on the project kickoff and concept shapin
 **Total time: 1 hours**
 ---
 
-## Aug 28, 2026: Power inlet and panel mount planning
+## 1 hours
 
 Work done:
 - Dry-fit the bulkhead connector and checked alignment and checked the result
@@ -2428,7 +2428,7 @@ This session moved the project forward on the power inlet and panel mount planni
 **Total time: 1 hours**
 ---
 
-## Aug 29, 2026: Speaker port tuning
+## 1 hours
 
 Work done:
 - Found optimal port length gives tuning at 245 Hz and tuned the settings
@@ -2442,7 +2442,7 @@ This session moved the project forward on the speaker port tuning work.
 **Total time: 1 hours**
 ---
 
-## Aug 31, 2026: Wi-Fi throughput near shower
+## 1 hours
 
 Work done:
 - Logged the throughput numbers for the install notes
@@ -2457,7 +2457,7 @@ This session moved the project forward on the wi-fi throughput near shower work.
 **Total time: 1 hours**
 ---
 
-## Aug 31, 2026: Shower noise masking test
+## 3 hours
 
 Work done:
 - Added a note to keep prompts under 2 seconds for clarity
@@ -2473,7 +2473,7 @@ This session moved the project forward on the shower noise masking test work.
 **Total time: 3 hours**
 ---
 
-## Sep 1, 2026: Enclosure 3D modeling
+## 2 hours
 
 Work done:
 - Modeled the two-part ASA enclosure in the CAD tool and logged the numbers
@@ -2487,7 +2487,7 @@ This session moved the project forward on the enclosure 3d modeling work.
 **Total time: 2 hours**
 ---
 
-## Sep 2, 2026: PCB layout
+## 2 hours
 
 Work done:
 - Routed the mic input and the speaker amp traces
@@ -2502,7 +2502,7 @@ This session moved the project forward on the pcb layout work.
 **Total time: 2 hours**
 ---
 
-## Sep 5, 2026: Schematic wiring
+## 1 hours
 
 Work done:
 - Added the power sequencing for the amp enable line
@@ -2518,7 +2518,7 @@ This session moved the project forward on the schematic wiring work.
 **Total time: 1 hours**
 ---
 
-## Sep 4, 2026: Audio signal path test
+## 1 hours
 
 Work done:
 - Checked for clicks and pops at the buffer transitions and checked the result
@@ -2532,7 +2532,7 @@ This session moved the project forward on the audio signal path test work.
 **Total time: 1 hours**
 ---
 
-## Sep 5, 2026: Voice pipeline map
+## 2 hours
 
 Work done:
 - Wrote the pipeline notes for the software doc
@@ -2547,7 +2547,7 @@ This session moved the project forward on the voice pipeline map work.
 **Total time: 2 hours**
 ---
 
-## Sep 6, 2026: Server music integration
+## 1 hours
 
 Work done:
 - Connected the device to the self-hosted music server and logged the numbers
@@ -2563,7 +2563,7 @@ This session moved the project forward on the server music integration work.
 **Total time: 1 hours**
 ---
 
-## Sep 8, 2026: Display animation test
+## 1 hours
 
 Work done:
 - Drew the simple waveform animation for the playing screen and tuned the settings
@@ -2577,7 +2577,7 @@ This session moved the project forward on the display animation test work.
 **Total time: 1 hours**
 ---
 
-## Sep 8, 2026: Button and touch interface
+## 1 hours
 
 Work done:
 - Added the touch wake gesture for the screen
@@ -2592,7 +2592,7 @@ This session moved the project forward on the button and touch interface work.
 **Total time: 1 hours**
 ---
 
-## Sep 9, 2026: Enclosure sealing plan
+## 1 hours
 
 Work done:
 - Checked the drainage holes for condensation escape
@@ -2608,7 +2608,7 @@ This session moved the project forward on the enclosure sealing plan work.
 **Total time: 1 hours**
 ---
 
-## Sep 12, 2026: Install location mockup
+## 1 hours
 
 Work done:
 - Logged the install location notes and tuned the settings
@@ -2622,7 +2622,7 @@ This session moved the project forward on the install location mockup work.
 **Total time: 1 hours**
 ---
 
-## Sep 12, 2026: Final build photo setup
+## 1 hours
 
 Work done:
 - Set up the build photo with all components on the bench and checked the result
@@ -2637,7 +2637,7 @@ This session moved the project forward on the final build photo setup work.
 **Total time: 1 hours**
 ---
 
-## Sep 12, 2026: Project kickoff and concept shaping
+## 1 hours
 
 Work done:
 - First pass at the project shape and scope
@@ -2653,7 +2653,7 @@ This session moved the project forward on the project kickoff and concept shapin
 **Total time: 1 hours**
 ---
 
-## Sep 13, 2026: Power inlet and panel mount planning
+## 1 hours
 
 Work done:
 - Added a thin washer shim behind the flange to correct proud mounting and tuned the settings
@@ -2667,7 +2667,7 @@ This session moved the project forward on the power inlet and panel mount planni
 **Total time: 1 hours**
 ---
 
-## Sep 14, 2026: Speaker port tuning
+## 1 hours
 
 Work done:
 - Locked the port length at the optimal value
@@ -2682,7 +2682,7 @@ This session moved the project forward on the speaker port tuning work.
 **Total time: 1 hours**
 ---
 
-## Sep 16, 2026: Wi-Fi throughput near shower
+## 2 hours
 
 Work done:
 - Decided to default the device to 2.4 GHz for reliability
@@ -2698,7 +2698,7 @@ This session moved the project forward on the wi-fi throughput near shower work.
 **Total time: 2 hours**
 ---
 
-## Sep 16, 2026: Shower noise masking test
+## 1 hours
 
 Work done:
 - Tested whether the speaker is heard over shower noise and logged the numbers
@@ -2712,7 +2712,7 @@ This session moved the project forward on the shower noise masking test work.
 **Total time: 1 hours**
 ---
 
-## Sep 19, 2026: Enclosure 3D modeling
+## 1 hours
 
 Work done:
 - Checked wall thickness against the ASA print recommendations
@@ -2727,7 +2727,7 @@ This session moved the project forward on the enclosure 3d modeling work.
 **Total time: 1 hours**
 ---
 
-## Sep 18, 2026: PCB layout
+## 1 hours
 
 Work done:
 - Added the USB-C power entry and the HDMI debug header and checked the result
@@ -2743,7 +2743,7 @@ This session moved the project forward on the pcb layout work.
 **Total time: 1 hours**
 ---
 
-## Sep 20, 2026: Schematic wiring
+## 2 hours
 
 Work done:
 - Checked the supply current budget for the speaker at max volume and tuned the settings
@@ -2757,7 +2757,7 @@ This session moved the project forward on the schematic wiring work.
 **Total time: 2 hours**
 ---
 
-## Sep 20, 2026: Audio signal path test
+## 2 hours
 
 Work done:
 - Logged the final audio path configuration
@@ -2772,7 +2772,7 @@ This session moved the project forward on the audio signal path test work.
 **Total time: 2 hours**
 ---
 
-## Sep 21, 2026: Voice pipeline map
+## 1 hours
 
 Work done:
 - Mapped the voice recognition pipeline from mic to command and logged the numbers
@@ -2788,7 +2788,7 @@ This session moved the project forward on the voice pipeline map work.
 **Total time: 1 hours**
 ---
 
-## Sep 22, 2026: Server music integration
+## 1 hours
 
 Work done:
 - Tested play/pause/volume from the device to the server and tuned the settings
@@ -2802,7 +2802,7 @@ This session moved the project forward on the server music integration work.
 **Total time: 1 hours**
 ---
 
-## Sep 24, 2026: Display animation test
+## 1 hours
 
 Work done:
 - Checked the animation frame rate on the device display
@@ -2817,7 +2817,7 @@ This session moved the project forward on the display animation test work.
 **Total time: 1 hours**
 ---
 
-## Sep 26, 2026: Button and touch interface
+## 1 hours
 
 Work done:
 - Checked the button response time against the voice latency
@@ -2833,7 +2833,7 @@ This session moved the project forward on the button and touch interface work.
 **Total time: 1 hours**
 ---
 
-## Sep 25, 2026: Enclosure sealing plan
+## 3 hours
 
 Work done:
 - Wrote the sealing plan for the build doc and checked the result
@@ -2847,7 +2847,7 @@ This session moved the project forward on the enclosure sealing plan work.
 **Total time: 3 hours**
 ---
 
-## Sep 26, 2026: Install location mockup
+## 2 hours
 
 Work done:
 - Mocked up the install location in the bathroom wall and logged the numbers
@@ -2862,7 +2862,7 @@ This session moved the project forward on the install location mockup work.
 **Total time: 2 hours**
 ---
 
-## Sep 28, 2026: Final build photo setup
+## 2 hours
 
 Work done:
 - Photographed the PCB next to the speaker and mic
@@ -2878,7 +2878,7 @@ This session moved the project forward on the final build photo setup work.
 **Total time: 2 hours**
 ---
 
-## Sep 28, 2026: Project kickoff and concept shaping
+## 1 hours
 
 Work done:
 - Initial ideas for enclosure and interface direction and tuned the settings
@@ -2892,7 +2892,7 @@ This session moved the project forward on the project kickoff and concept shapin
 **Total time: 1 hours**
 ---
 
-## Sep 29, 2026: Power inlet and panel mount planning
+## 1 hours
 
 Work done:
 - Torqued the inlet screws to finger-tight and verified cable grip
@@ -2907,7 +2907,7 @@ This session moved the project forward on the power inlet and panel mount planni
 **Total time: 1 hours**
 ---
 
-## Sep 30, 2026: Speaker port tuning
+## 2 hours
 
 Work done:
 - Documented the tuning result in the hardware notes
@@ -2923,7 +2923,7 @@ This session moved the project forward on the speaker port tuning work.
 **Total time: 2 hours**
 ---
 
-## Oct 3, 2026: Wi-Fi throughput near shower
+## 1 hours
 
 Work done:
 - Measured TCP throughput from device to server in shower position and logged the numbers
@@ -2937,7 +2937,7 @@ This session moved the project forward on the wi-fi throughput near shower work.
 **Total time: 1 hours**
 ---
 
-## Oct 2, 2026: Shower noise masking test
+## 1 hours
 
 Work done:
 - Ran the device at 70% volume during a 75 dB shower and checked the result
@@ -2952,7 +2952,7 @@ This session moved the project forward on the shower noise masking test work.
 **Total time: 1 hours**
 ---
 
-## Oct 3, 2026: Enclosure 3D modeling
+## 1 hours
 
 Work done:
 - Ran a fit check against the PCB and speaker dimensions
@@ -2968,7 +2968,7 @@ This session moved the project forward on the enclosure 3d modeling work.
 **Total time: 1 hours**
 ---
 
-## Oct 4, 2026: PCB layout
+## 1 hours
 
 Work done:
 - Ran DRC and fixed the two short warnings on the audio path and tuned the settings
@@ -2982,7 +2982,7 @@ This session moved the project forward on the pcb layout work.
 **Total time: 1 hours**
 ---
 
-## Oct 6, 2026: Schematic wiring
+## 1 hours
 
 Work done:
 - Saved the schematic in the repo source format
@@ -2997,7 +2997,7 @@ This session moved the project forward on the schematic wiring work.
 **Total time: 1 hours**
 ---
 
-## Oct 6, 2026: Audio signal path test
+## 1 hours
 
 Work done:
 - Tested the mic-to-speaker latency end to end and logged the numbers
@@ -3013,7 +3013,7 @@ This session moved the project forward on the audio signal path test work.
 **Total time: 1 hours**
 ---
 
-## Oct 7, 2026: Voice pipeline map
+## 1 hours
 
 Work done:
 - Identified the wake word stage and the command parse stage and tuned the settings
@@ -3027,7 +3027,7 @@ This session moved the project forward on the voice pipeline map work.
 **Total time: 1 hours**
 ---
 
-## Oct 10, 2026: Server music integration
+## 1 hours
 
 Work done:
 - Added the voice command mapping for track navigation
@@ -3042,7 +3042,7 @@ This session moved the project forward on the server music integration work.
 **Total time: 1 hours**
 ---
 
-## Oct 10, 2026: Display animation test
+## 1 hours
 
 Work done:
 - Tuned the animation timing to match the audio mood and checked the result
@@ -3058,7 +3058,7 @@ This session moved the project forward on the display animation test work.
 **Total time: 1 hours**
 ---
 
-## Oct 10, 2026: Button and touch interface
+## 2 hours
 
 Work done:
 - Documented the interface behavior and tuned the settings
@@ -3072,7 +3072,7 @@ This session moved the project forward on the button and touch interface work.
 **Total time: 2 hours**
 ---
 
-## Oct 11, 2026: Enclosure sealing plan
+## 1 hours
 
 Work done:
 - Planned the sealing approach for the wet-room enclosure and logged the numbers
@@ -3087,7 +3087,7 @@ This session moved the project forward on the enclosure sealing plan work.
 **Total time: 1 hours**
 ---
 
-## Oct 12, 2026: Install location mockup
+## 1 hours
 
 Work done:
 - Checked the device fit against the wall cavity
@@ -3103,7 +3103,7 @@ This session moved the project forward on the install location mockup work.
 **Total time: 1 hours**
 ---
 
-## Oct 14, 2026: Final build photo setup
+## 1 hours
 
 Work done:
 - Photographed the enclosure halves on the print bed and tuned the settings
@@ -3117,7 +3117,7 @@ This session moved the project forward on the final build photo setup work.
 **Total time: 1 hours**
 ---
 
-## Oct 14, 2026: Project kickoff and concept shaping
+## 2 hours
 
 Work done:
 - Early notes on voice vs touch tradeoffs
@@ -3132,7 +3132,7 @@ This session moved the project forward on the project kickoff and concept shapin
 **Total time: 2 hours**
 ---
 
-## Oct 17, 2026: Power inlet and panel mount planning
+## 2 hours
 
 Work done:
 - Marked the cable routing path inside the enclosure
@@ -3148,7 +3148,7 @@ This session moved the project forward on the power inlet and panel mount planni
 **Total time: 2 hours**
 ---
 
-## Oct 16, 2026: Speaker port tuning
+## 1 hours
 
 Work done:
 - Swept the speaker port tuning by adjusting port length in 1 mm steps and checked the result
@@ -3162,7 +3162,7 @@ This session moved the project forward on the speaker port tuning work.
 **Total time: 1 hours**
 ---
 
-## Oct 18, 2026: Wi-Fi throughput near shower
+## 1 hours
 
 Work done:
 - Ran the test at 2.4 GHz and 5 GHz to compare penetration
@@ -3177,7 +3177,7 @@ This session moved the project forward on the wi-fi throughput near shower work.
 **Total time: 1 hours**
 ---
 
-## Oct 18, 2026: Shower noise masking test
+## 1 hours
 
 Work done:
 - Confirmed the voice prompts are audible over the water noise
@@ -3193,7 +3193,7 @@ This session moved the project forward on the shower noise masking test work.
 **Total time: 1 hours**
 ---
 
-## Oct 19, 2026: Enclosure 3D modeling
+## 1 hours
 
 Work done:
 - Added the cable gland boss and the speaker grille opening and tuned the settings
@@ -3207,7 +3207,7 @@ This session moved the project forward on the enclosure 3d modeling work.
 **Total time: 1 hours**
 ---
 
-## Oct 20, 2026: PCB layout
+## 3 hours
 
 Work done:
 - Exported the Gerber files for the first fab order
@@ -3222,7 +3222,7 @@ This session moved the project forward on the pcb layout work.
 **Total time: 3 hours**
 ---
 
-## Oct 22, 2026: Schematic wiring
+## 2 hours
 
 Work done:
 - Drew the mic preamp stage and the speaker driver stage and logged the numbers
@@ -3238,7 +3238,7 @@ This session moved the project forward on the schematic wiring work.
 **Total time: 2 hours**
 ---
 
-## Oct 24, 2026: Audio signal path test
+## 2 hours
 
 Work done:
 - Measured the round-trip time on the device and tuned the settings
@@ -3252,7 +3252,7 @@ This session moved the project forward on the audio signal path test work.
 **Total time: 2 hours**
 ---
 
-## Oct 23, 2026: Voice pipeline map
+## 1 hours
 
 Work done:
 - Decided on the voice model size that fits the device RAM and checked the result
@@ -3267,7 +3267,7 @@ This session moved the project forward on the voice pipeline map work.
 **Total time: 1 hours**
 ---
 
-## Oct 24, 2026: Server music integration
+## 1 hours
 
 Work done:
 - Checked the server API response times for playlist loads
@@ -3283,7 +3283,7 @@ This session moved the project forward on the server music integration work.
 **Total time: 1 hours**
 ---
 
-## Oct 26, 2026: Display animation test
+## 2 hours
 
 Work done:
 - Saved the animation assets in the repo and tuned the settings
@@ -3297,7 +3297,7 @@ This session moved the project forward on the display animation test work.
 **Total time: 2 hours**
 ---
 
-## Oct 26, 2026: Button and touch interface
+## 1 hours
 
 Work done:
 - Wired the physical button for the voice trigger and logged the numbers
@@ -3312,7 +3312,7 @@ This session moved the project forward on the button and touch interface work.
 **Total time: 1 hours**
 ---
 
-## Oct 27, 2026: Enclosure sealing plan
+## 1 hours
 
 Work done:
 - Selected the ASA material for moisture resistance
@@ -3328,7 +3328,7 @@ This session moved the project forward on the enclosure sealing plan work.
 **Total time: 1 hours**
 ---
 
-## Oct 28, 2026: Install location mockup
+## 1 hours
 
 Work done:
 - Measured the speaker throw to the shower area and tuned the settings
@@ -3342,7 +3342,7 @@ This session moved the project forward on the install location mockup work.
 **Total time: 1 hours**
 ---
 
-## Oct 31, 2026: Final build photo setup
+## 1 hours
 
 Work done:
 - Photographed the device assembled on the panel
@@ -3357,7 +3357,7 @@ This session moved the project forward on the final build photo setup work.
 **Total time: 1 hours**
 ---
 
-## Oct 30, 2026: Project kickoff and concept shaping
+## 1 hours
 
 Work done:
 - Sketch of the target user flow and checked the result
@@ -3373,7 +3373,7 @@ This session moved the project forward on the project kickoff and concept shapin
 **Total time: 1 hours**
 ---
 
-## Oct 31, 2026: Power inlet and panel mount planning
+## 1 hours
 
 Work done:
 - Drilled the panel-mount power inlet opening at the rear face and logged the numbers
@@ -3387,7 +3387,7 @@ This session moved the project forward on the power inlet and panel mount planni
 **Total time: 1 hours**
 ---
 
-## Nov 1, 2026: Speaker port tuning
+## 1 hours
 
 Work done:
 - Measured frequency response at each port length step
@@ -3402,7 +3402,7 @@ This session moved the project forward on the speaker port tuning work.
 **Total time: 1 hours**
 ---
 
-## Nov 3, 2026: Wi-Fi throughput near shower
+## 1 hours
 
 Work done:
 - Found 2.4 GHz holds connection where 5 GHz drops near the glass
@@ -3418,7 +3418,7 @@ This session moved the project forward on the wi-fi throughput near shower work.
 **Total time: 1 hours**
 ---
 
-## Nov 3, 2026: Shower noise masking test
+## 1 hours
 
 Work done:
 - Recorded the masking threshold for the audio tuning doc and tuned the settings
@@ -3432,7 +3432,7 @@ This session moved the project forward on the shower noise masking test work.
 **Total time: 1 hours**
 ---
 
-## Nov 4, 2026: Enclosure 3D modeling
+## 2 hours
 
 Work done:
 - Exported the STL for the first print test
@@ -3447,7 +3447,7 @@ This session moved the project forward on the enclosure 3d modeling work.
 **Total time: 2 hours**
 ---
 
-## Nov 7, 2026: PCB layout
+## 1 hours
 
 Work done:
 - Placed the Pi Zero 2 W footprint on the board and logged the numbers
@@ -3463,7 +3463,7 @@ This session moved the project forward on the pcb layout work.
 **Total time: 1 hours**
 ---
 
-## Nov 7, 2026: Schematic wiring
+## 1 hours
 
 Work done:
 - Connected the Pi GPIO for the button and the display and checked the result
@@ -3477,7 +3477,7 @@ This session moved the project forward on the schematic wiring work.
 **Total time: 1 hours**
 ---
 
-## Nov 7, 2026: Audio signal path test
+## 1 hours
 
 Work done:
 - Tuned the buffer size to keep latency under 200 ms
@@ -3492,7 +3492,7 @@ This session moved the project forward on the audio signal path test work.
 **Total time: 1 hours**
 ---
 
-## Nov 8, 2026: Voice pipeline map
+## 2 hours
 
 Work done:
 - Drew the pipeline diagram for the docs
@@ -3508,7 +3508,7 @@ This session moved the project forward on the voice pipeline map work.
 **Total time: 2 hours**
 ---
 
-## Nov 9, 2026: Server music integration
+## 2 hours
 
 Work done:
 - Logged the server integration notes and tuned the settings
@@ -3522,7 +3522,7 @@ This session moved the project forward on the server music integration work.
 **Total time: 2 hours**
 ---
 
-## Nov 11, 2026: Display animation test
+## 1 hours
 
 Work done:
 - Tested the screen animations for the idle and playing states and logged the numbers
@@ -3537,7 +3537,7 @@ This session moved the project forward on the display animation test work.
 **Total time: 1 hours**
 ---
 
-## Nov 11, 2026: Button and touch interface
+## 1 hours
 
 Work done:
 - Tested the button debounce in software
@@ -3553,7 +3553,7 @@ This session moved the project forward on the button and touch interface work.
 **Total time: 1 hours**
 ---
 
-## Nov 14, 2026: Enclosure sealing plan
+## 1 hours
 
 Work done:
 - Designed the gasket groove for the lid seal and tuned the settings
@@ -3567,7 +3567,7 @@ This session moved the project forward on the enclosure sealing plan work.
 **Total time: 1 hours**
 ---
 
-## Nov 13, 2026: Install location mockup
+## 1 hours
 
 Work done:
 - Marked the power and network entry points and checked the result
@@ -3582,7 +3582,7 @@ This session moved the project forward on the install location mockup work.
 **Total time: 1 hours**
 ---
 
-## Nov 15, 2026: Final build photo setup
+## 3 hours
 
 Work done:
 - Selected the final build photo for the README
@@ -3598,7 +3598,7 @@ This session moved the project forward on the final build photo setup work.
 **Total time: 3 hours**
 ---
 
-## Nov 15, 2026: Project kickoff and concept shaping
+## 2 hours
 
 Work done:
 - Background research on bathroom-friendly music setups and logged the numbers
