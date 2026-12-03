@@ -11,7 +11,7 @@ A bathroom voice music device that plays songs from a self-hosted open source mu
 
 ## Why this exists
 
-The goal is a dedicated device for music in the bathroom without hauling a phone into the wet area every time. It keeps the phone out of the shower while still giving a fast, natural way to request music.
+The goal is a dedicated device for music in the bathroom without hauling a phone into the shower every time. It keeps the phone out of the shower while still giving a fast, natural way to request music.
 
 ## Chosen stack
 
@@ -97,7 +97,7 @@ Additional diagrams:
 - Display + touch: small SPI touch LCD, e.g. 3.5" class with FT6236 or similar
 - Speaker: small waterproof-friendly speaker, sealed or membrane-protected type
 - Acoustic membrane / vent: waterproof acoustic membrane, e.g. Gore or equivalent vent cover
-- Enclosure material: Prusament ASA — https://prusa.io/3d-printing-materials/asa/ or Polymaker ASA — https://www.polymaker.com/product/polyformer-as
+- Enclosure material: Prusament ASA — https://prusa.io/3d-printing-materials/asa/ or Polymament ASA — https://www.polymaker.com/product/polyformer-as
 - Power hardware: panel-mount sealed power inlet, e.g. 10 mm or 12 mm bulkhead connector
 - Sealing parts: closed-cell foam cord or silicone gasket material for the enclosure split
 - Internal hardware: M2.5 or M3 screws, threaded inserts, and standoffs matched to the enclosure and board
