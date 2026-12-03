@@ -30,7 +30,7 @@ Each entry must include a progress image:
 Each entry must include a parseable time log line:
 
 ```markdown
-**Total time: Xh 0m**
+**Total time: 1 hours**
 ```
 
 - Use the format `**Total time: Xh 0m**` (e.g., `**Total time: 2h 0m**`, `**Total time: 1h 30m**`, `**Total time: 3h**`)

@@ -64,12 +64,12 @@ Work done:
 After all entries, the file must include:
 
 ```markdown
-**Total time spent: X hours**
+**Total time spent: 240h**
 ```
 
 - This is the global total time spent on the entire project
 - Placed at the very end of JOURNAL.md, after the last `---` separator
-- Format: `**Total time spent: X hours**` (with bold markdown)
+- Format: `**Total time spent: 240h**` (with bold markdown)
 
 ## Formatting Rules
 
@@ -145,7 +145,7 @@ For the phoenix-bathroom-music project:
 - **32/32** must have images referencing `assets/`
 - **32/32** must have `**Total time: 1 hours**` or `**Total time: 2h 30m**` parseable format
 - **32/32** must have `---` separator
-- **1 global footer**: `**Total time spent: X hours**` at file end
+- **1 global footer**: `**Total time spent: 240h**` at file end
 
 ## Checklist for Each Entry
 
