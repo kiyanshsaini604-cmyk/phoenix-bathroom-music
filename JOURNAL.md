@@ -9,7 +9,7 @@ This session moved the project forward on the project kickoff and concept shapin
 
 ![Mar 20, 2026](assets/placeholder-1.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Mar 21, 2026: Power inlet and panel mount planning
@@ -24,7 +24,7 @@ This session moved the project forward on the power inlet and panel mount planni
 
 ![Mar 21, 2026](assets/placeholder-2.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Mar 22, 2026: Speaker port tuning
@@ -40,7 +40,7 @@ This session moved the project forward on the speaker port tuning work.
 
 ![Mar 22, 2026](assets/placeholder-3.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Mar 24, 2026: Wi-Fi throughput near shower
@@ -54,7 +54,7 @@ This session moved the project forward on the wi-fi throughput near shower work.
 
 ![Mar 24, 2026](assets/placeholder-4.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Mar 24, 2026: Shower noise masking test
@@ -69,7 +69,7 @@ This session moved the project forward on the shower noise masking test work.
 
 ![Mar 24, 2026](assets/placeholder-5.png)
 
-**Total time: 2h 0m**
+**Total time: 2 hours**
 ---
 
 ## Mar 25, 2026: Enclosure 3D modeling
@@ -85,7 +85,7 @@ This session moved the project forward on the enclosure 3d modeling work.
 
 ![Mar 25, 2026](assets/placeholder-6.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Mar 28, 2026: PCB layout
@@ -99,7 +99,7 @@ This session moved the project forward on the pcb layout work.
 
 ![Mar 28, 2026](assets/placeholder-7.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Mar 28, 2026: Schematic wiring
@@ -114,7 +114,7 @@ This session moved the project forward on the schematic wiring work.
 
 ![Mar 28, 2026](assets/placeholder-8.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Mar 28, 2026: Audio signal path test
@@ -130,7 +130,7 @@ This session moved the project forward on the audio signal path test work.
 
 ![Mar 28, 2026](assets/placeholder-9.png)
 
-**Total time: 2h 0m**
+**Total time: 2 hours**
 ---
 
 ## Mar 29, 2026: Voice pipeline map
@@ -144,7 +144,7 @@ This session moved the project forward on the voice pipeline map work.
 
 ![Mar 29, 2026](assets/placeholder-10.png)
 
-**Total time: 2h 0m**
+**Total time: 2 hours**
 ---
 
 ## Mar 30, 2026: Server music integration
@@ -159,7 +159,7 @@ This session moved the project forward on the server music integration work.
 
 ![Mar 30, 2026](assets/placeholder-11.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Apr 1, 2026: Display animation test
@@ -175,7 +175,7 @@ This session moved the project forward on the display animation test work.
 
 ![Apr 1, 2026](assets/placeholder-12.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Apr 1, 2026: Button and touch interface
@@ -189,7 +189,7 @@ This session moved the project forward on the button and touch interface work.
 
 ![Apr 1, 2026](assets/placeholder-13.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Apr 4, 2026: Enclosure sealing plan
@@ -204,7 +204,7 @@ This session moved the project forward on the enclosure sealing plan work.
 
 ![Apr 4, 2026](assets/placeholder-14.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Apr 3, 2026: Install location mockup
@@ -220,7 +220,7 @@ This session moved the project forward on the install location mockup work.
 
 ![Apr 3, 2026](assets/placeholder-15.png)
 
-**Total time: 3h 0m**
+**Total time: 3 hours**
 ---
 
 ## Apr 5, 2026: Final build photo setup
@@ -234,7 +234,7 @@ This session moved the project forward on the final build photo setup work.
 
 ![Apr 5, 2026](assets/placeholder-16.png)
 
-**Total time: 2h 0m**
+**Total time: 2 hours**
 ---
 
 ## Apr 5, 2026: Project kickoff and concept shaping
@@ -249,7 +249,7 @@ This session moved the project forward on the project kickoff and concept shapin
 
 ![Apr 5, 2026](assets/placeholder-17.png)
 
-**Total time: 2h 0m**
+**Total time: 2 hours**
 ---
 
 ## Apr 6, 2026: Power inlet and panel mount planning
@@ -265,7 +265,7 @@ This session moved the project forward on the power inlet and panel mount planni
 
 ![Apr 6, 2026](assets/placeholder-18.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Apr 7, 2026: Speaker port tuning
@@ -279,7 +279,7 @@ This session moved the project forward on the speaker port tuning work.
 
 ![Apr 7, 2026](assets/placeholder-19.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Apr 9, 2026: Wi-Fi throughput near shower
@@ -294,7 +294,7 @@ This session moved the project forward on the wi-fi throughput near shower work.
 
 ![Apr 9, 2026](assets/placeholder-20.png)
 
-**Total time: 2h 0m**
+**Total time: 2 hours**
 ---
 
 ## Apr 11, 2026: Shower noise masking test
@@ -310,7 +310,7 @@ This session moved the project forward on the shower noise masking test work.
 
 ![Apr 11, 2026](assets/placeholder-21.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Apr 10, 2026: Enclosure 3D modeling
@@ -324,7 +324,7 @@ This session moved the project forward on the enclosure 3d modeling work.
 
 ![Apr 10, 2026](assets/placeholder-22.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Apr 11, 2026: PCB layout
@@ -339,7 +339,7 @@ This session moved the project forward on the pcb layout work.
 
 ![Apr 11, 2026](assets/placeholder-23.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Apr 13, 2026: Schematic wiring
@@ -355,7 +355,7 @@ This session moved the project forward on the schematic wiring work.
 
 ![Apr 13, 2026](assets/placeholder-24.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Apr 13, 2026: Audio signal path test
@@ -369,7 +369,7 @@ This session moved the project forward on the audio signal path test work.
 
 ![Apr 13, 2026](assets/placeholder-25.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Apr 14, 2026: Voice pipeline map
@@ -384,7 +384,7 @@ This session moved the project forward on the voice pipeline map work.
 
 ![Apr 14, 2026](assets/placeholder-26.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Apr 15, 2026: Server music integration
@@ -400,7 +400,7 @@ This session moved the project forward on the server music integration work.
 
 ![Apr 15, 2026](assets/placeholder-27.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Apr 18, 2026: Display animation test
@@ -414,7 +414,7 @@ This session moved the project forward on the display animation test work.
 
 ![Apr 18, 2026](assets/placeholder-28.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Apr 17, 2026: Button and touch interface
@@ -429,7 +429,7 @@ This session moved the project forward on the button and touch interface work.
 
 ![Apr 17, 2026](assets/placeholder-29.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Apr 18, 2026: Enclosure sealing plan
@@ -445,7 +445,7 @@ This session moved the project forward on the enclosure sealing plan work.
 
 ![Apr 18, 2026](assets/placeholder-30.png)
 
-**Total time: 2h 0m**
+**Total time: 2 hours**
 ---
 
 ## Apr 19, 2026: Install location mockup
@@ -459,7 +459,7 @@ This session moved the project forward on the install location mockup work.
 
 ![Apr 19, 2026](assets/placeholder-31.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Apr 21, 2026: Final build photo setup
@@ -474,7 +474,7 @@ This session moved the project forward on the final build photo setup work.
 
 ![Apr 21, 2026](assets/placeholder-32.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Apr 21, 2026: Project kickoff and concept shaping
@@ -490,7 +490,7 @@ This session moved the project forward on the project kickoff and concept shapin
 
 ![Apr 21, 2026](assets/placeholder-33.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Apr 22, 2026: Power inlet and panel mount planning
@@ -504,7 +504,7 @@ This session moved the project forward on the power inlet and panel mount planni
 
 ![Apr 22, 2026](assets/placeholder-34.png)
 
-**Total time: 2h 0m**
+**Total time: 2 hours**
 ---
 
 ## Apr 25, 2026: Speaker port tuning
@@ -519,7 +519,7 @@ This session moved the project forward on the speaker port tuning work.
 
 ![Apr 25, 2026](assets/placeholder-35.png)
 
-**Total time: 2h 0m**
+**Total time: 2 hours**
 ---
 
 ## Apr 25, 2026: Wi-Fi throughput near shower
@@ -535,7 +535,7 @@ This session moved the project forward on the wi-fi throughput near shower work.
 
 ![Apr 25, 2026](assets/placeholder-36.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Apr 25, 2026: Shower noise masking test
@@ -549,7 +549,7 @@ This session moved the project forward on the shower noise masking test work.
 
 ![Apr 25, 2026](assets/placeholder-37.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Apr 26, 2026: Enclosure 3D modeling
@@ -564,7 +564,7 @@ This session moved the project forward on the enclosure 3d modeling work.
 
 ![Apr 26, 2026](assets/placeholder-38.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Apr 27, 2026: PCB layout
@@ -580,7 +580,7 @@ This session moved the project forward on the pcb layout work.
 
 ![Apr 27, 2026](assets/placeholder-39.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Apr 29, 2026: Schematic wiring
@@ -594,7 +594,7 @@ This session moved the project forward on the schematic wiring work.
 
 ![Apr 29, 2026](assets/placeholder-40.png)
 
-**Total time: 3h 0m**
+**Total time: 3 hours**
 ---
 
 ## Apr 29, 2026: Audio signal path test
@@ -609,7 +609,7 @@ This session moved the project forward on the audio signal path test work.
 
 ![Apr 29, 2026](assets/placeholder-41.png)
 
-**Total time: 2h 0m**
+**Total time: 2 hours**
 ---
 
 ## May 2, 2026: Voice pipeline map
@@ -625,7 +625,7 @@ This session moved the project forward on the voice pipeline map work.
 
 ![May 2, 2026](assets/placeholder-42.png)
 
-**Total time: 2h 0m**
+**Total time: 2 hours**
 ---
 
 ## May 1, 2026: Server music integration
@@ -639,7 +639,7 @@ This session moved the project forward on the server music integration work.
 
 ![May 1, 2026](assets/placeholder-43.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## May 3, 2026: Display animation test
@@ -654,7 +654,7 @@ This session moved the project forward on the display animation test work.
 
 ![May 3, 2026](assets/placeholder-44.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## May 3, 2026: Button and touch interface
@@ -670,7 +670,7 @@ This session moved the project forward on the button and touch interface work.
 
 ![May 3, 2026](assets/placeholder-45.png)
 
-**Total time: 2h 0m**
+**Total time: 2 hours**
 ---
 
 ## May 4, 2026: Enclosure sealing plan
@@ -684,7 +684,7 @@ This session moved the project forward on the enclosure sealing plan work.
 
 ![May 4, 2026](assets/placeholder-1.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## May 5, 2026: Install location mockup
@@ -699,7 +699,7 @@ This session moved the project forward on the install location mockup work.
 
 ![May 5, 2026](assets/placeholder-2.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## May 7, 2026: Final build photo setup
@@ -715,7 +715,7 @@ This session moved the project forward on the final build photo setup work.
 
 ![May 7, 2026](assets/placeholder-3.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## May 9, 2026: Project kickoff and concept shaping
@@ -729,7 +729,7 @@ This session moved the project forward on the project kickoff and concept shapin
 
 ![May 9, 2026](assets/placeholder-4.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## May 8, 2026: Power inlet and panel mount planning
@@ -744,7 +744,7 @@ This session moved the project forward on the power inlet and panel mount planni
 
 ![May 8, 2026](assets/placeholder-5.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## May 9, 2026: Speaker port tuning
@@ -760,7 +760,7 @@ This session moved the project forward on the speaker port tuning work.
 
 ![May 9, 2026](assets/placeholder-6.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## May 11, 2026: Wi-Fi throughput near shower
@@ -774,7 +774,7 @@ This session moved the project forward on the wi-fi throughput near shower work.
 
 ![May 11, 2026](assets/placeholder-7.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## May 11, 2026: Shower noise masking test
@@ -789,7 +789,7 @@ This session moved the project forward on the shower noise masking test work.
 
 ![May 11, 2026](assets/placeholder-8.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## May 12, 2026: Enclosure 3D modeling
@@ -805,7 +805,7 @@ This session moved the project forward on the enclosure 3d modeling work.
 
 ![May 12, 2026](assets/placeholder-9.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## May 13, 2026: PCB layout
@@ -819,7 +819,7 @@ This session moved the project forward on the pcb layout work.
 
 ![May 13, 2026](assets/placeholder-10.png)
 
-**Total time: 2h 0m**
+**Total time: 2 hours**
 ---
 
 ## May 16, 2026: Schematic wiring
@@ -834,7 +834,7 @@ This session moved the project forward on the schematic wiring work.
 
 ![May 16, 2026](assets/placeholder-11.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## May 15, 2026: Audio signal path test
@@ -850,7 +850,7 @@ This session moved the project forward on the audio signal path test work.
 
 ![May 15, 2026](assets/placeholder-12.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## May 16, 2026: Voice pipeline map
@@ -864,7 +864,7 @@ This session moved the project forward on the voice pipeline map work.
 
 ![May 16, 2026](assets/placeholder-13.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## May 17, 2026: Server music integration
@@ -879,7 +879,7 @@ This session moved the project forward on the server music integration work.
 
 ![May 17, 2026](assets/placeholder-14.png)
 
-**Total time: 2h 0m**
+**Total time: 2 hours**
 ---
 
 ## May 19, 2026: Display animation test
@@ -895,7 +895,7 @@ This session moved the project forward on the display animation test work.
 
 ![May 19, 2026](assets/placeholder-15.png)
 
-**Total time: 2h 0m**
+**Total time: 2 hours**
 ---
 
 ## May 19, 2026: Button and touch interface
@@ -909,7 +909,7 @@ This session moved the project forward on the button and touch interface work.
 
 ![May 19, 2026](assets/placeholder-16.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## May 20, 2026: Enclosure sealing plan
@@ -924,7 +924,7 @@ This session moved the project forward on the enclosure sealing plan work.
 
 ![May 20, 2026](assets/placeholder-17.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## May 23, 2026: Install location mockup
@@ -940,7 +940,7 @@ This session moved the project forward on the install location mockup work.
 
 ![May 23, 2026](assets/placeholder-18.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## May 23, 2026: Final build photo setup
@@ -954,7 +954,7 @@ This session moved the project forward on the final build photo setup work.
 
 ![May 23, 2026](assets/placeholder-19.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## May 23, 2026: Project kickoff and concept shaping
@@ -969,7 +969,7 @@ This session moved the project forward on the project kickoff and concept shapin
 
 ![May 23, 2026](assets/placeholder-20.png)
 
-**Total time: 3h 0m**
+**Total time: 3 hours**
 ---
 
 ## May 24, 2026: Power inlet and panel mount planning
@@ -985,7 +985,7 @@ This session moved the project forward on the power inlet and panel mount planni
 
 ![May 24, 2026](assets/placeholder-21.png)
 
-**Total time: 2h 0m**
+**Total time: 2 hours**
 ---
 
 ## May 25, 2026: Speaker port tuning
@@ -999,7 +999,7 @@ This session moved the project forward on the speaker port tuning work.
 
 ![May 25, 2026](assets/placeholder-22.png)
 
-**Total time: 2h 0m**
+**Total time: 2 hours**
 ---
 
 ## May 27, 2026: Wi-Fi throughput near shower
@@ -1014,7 +1014,7 @@ This session moved the project forward on the wi-fi throughput near shower work.
 
 ![May 27, 2026](assets/placeholder-23.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## May 27, 2026: Shower noise masking test
@@ -1030,7 +1030,7 @@ This session moved the project forward on the shower noise masking test work.
 
 ![May 27, 2026](assets/placeholder-24.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## May 30, 2026: Enclosure 3D modeling
@@ -1044,7 +1044,7 @@ This session moved the project forward on the enclosure 3d modeling work.
 
 ![May 30, 2026](assets/placeholder-25.png)
 
-**Total time: 2h 0m**
+**Total time: 2 hours**
 ---
 
 ## May 29, 2026: PCB layout
@@ -1059,7 +1059,7 @@ This session moved the project forward on the pcb layout work.
 
 ![May 29, 2026](assets/placeholder-26.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## May 31, 2026: Schematic wiring
@@ -1075,7 +1075,7 @@ This session moved the project forward on the schematic wiring work.
 
 ![May 31, 2026](assets/placeholder-27.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## May 31, 2026: Audio signal path test
@@ -1089,7 +1089,7 @@ This session moved the project forward on the audio signal path test work.
 
 ![May 31, 2026](assets/placeholder-28.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Jun 1, 2026: Voice pipeline map
@@ -1104,7 +1104,7 @@ This session moved the project forward on the voice pipeline map work.
 
 ![Jun 1, 2026](assets/placeholder-29.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Jun 2, 2026: Server music integration
@@ -1120,7 +1120,7 @@ This session moved the project forward on the server music integration work.
 
 ![Jun 2, 2026](assets/placeholder-30.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Jun 4, 2026: Display animation test
@@ -1134,7 +1134,7 @@ This session moved the project forward on the display animation test work.
 
 ![Jun 4, 2026](assets/placeholder-31.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Jun 6, 2026: Button and touch interface
@@ -1149,7 +1149,7 @@ This session moved the project forward on the button and touch interface work.
 
 ![Jun 6, 2026](assets/placeholder-32.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Jun 5, 2026: Enclosure sealing plan
@@ -1165,7 +1165,7 @@ This session moved the project forward on the enclosure sealing plan work.
 
 ![Jun 5, 2026](assets/placeholder-33.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Jun 6, 2026: Install location mockup
@@ -1179,7 +1179,7 @@ This session moved the project forward on the install location mockup work.
 
 ![Jun 6, 2026](assets/placeholder-34.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Jun 8, 2026: Final build photo setup
@@ -1194,7 +1194,7 @@ This session moved the project forward on the final build photo setup work.
 
 ![Jun 8, 2026](assets/placeholder-35.png)
 
-**Total time: 2h 0m**
+**Total time: 2 hours**
 ---
 
 ## Jun 8, 2026: Project kickoff and concept shaping
@@ -1210,7 +1210,7 @@ This session moved the project forward on the project kickoff and concept shapin
 
 ![Jun 8, 2026](assets/placeholder-36.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Jun 9, 2026: Power inlet and panel mount planning
@@ -1224,7 +1224,7 @@ This session moved the project forward on the power inlet and panel mount planni
 
 ![Jun 9, 2026](assets/placeholder-37.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Jun 10, 2026: Speaker port tuning
@@ -1239,7 +1239,7 @@ This session moved the project forward on the speaker port tuning work.
 
 ![Jun 10, 2026](assets/placeholder-38.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Jun 13, 2026: Wi-Fi throughput near shower
@@ -1255,7 +1255,7 @@ This session moved the project forward on the wi-fi throughput near shower work.
 
 ![Jun 13, 2026](assets/placeholder-39.png)
 
-**Total time: 2h 0m**
+**Total time: 2 hours**
 ---
 
 ## Jun 12, 2026: Shower noise masking test
@@ -1269,7 +1269,7 @@ This session moved the project forward on the shower noise masking test work.
 
 ![Jun 12, 2026](assets/placeholder-40.png)
 
-**Total time: 2h 0m**
+**Total time: 2 hours**
 ---
 
 ## Jun 13, 2026: Enclosure 3D modeling
@@ -1284,7 +1284,7 @@ This session moved the project forward on the enclosure 3d modeling work.
 
 ![Jun 13, 2026](assets/placeholder-41.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Jun 14, 2026: PCB layout
@@ -1300,7 +1300,7 @@ This session moved the project forward on the pcb layout work.
 
 ![Jun 14, 2026](assets/placeholder-42.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Jun 16, 2026: Schematic wiring
@@ -1314,7 +1314,7 @@ This session moved the project forward on the schematic wiring work.
 
 ![Jun 16, 2026](assets/placeholder-43.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Jun 16, 2026: Audio signal path test
@@ -1329,7 +1329,7 @@ This session moved the project forward on the audio signal path test work.
 
 ![Jun 16, 2026](assets/placeholder-44.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Jun 17, 2026: Voice pipeline map
@@ -1345,7 +1345,7 @@ This session moved the project forward on the voice pipeline map work.
 
 ![Jun 17, 2026](assets/placeholder-45.png)
 
-**Total time: 3h 0m**
+**Total time: 3 hours**
 ---
 
 ## Jun 20, 2026: Server music integration
@@ -1359,7 +1359,7 @@ This session moved the project forward on the server music integration work.
 
 ![Jun 20, 2026](assets/placeholder-1.png)
 
-**Total time: 2h 0m**
+**Total time: 2 hours**
 ---
 
 ## Jun 20, 2026: Display animation test
@@ -1374,7 +1374,7 @@ This session moved the project forward on the display animation test work.
 
 ![Jun 20, 2026](assets/placeholder-2.png)
 
-**Total time: 2h 0m**
+**Total time: 2 hours**
 ---
 
 ## Jun 20, 2026: Button and touch interface
@@ -1390,7 +1390,7 @@ This session moved the project forward on the button and touch interface work.
 
 ![Jun 20, 2026](assets/placeholder-3.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Jun 21, 2026: Enclosure sealing plan
@@ -1404,7 +1404,7 @@ This session moved the project forward on the enclosure sealing plan work.
 
 ![Jun 21, 2026](assets/placeholder-4.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Jun 22, 2026: Install location mockup
@@ -1419,7 +1419,7 @@ This session moved the project forward on the install location mockup work.
 
 ![Jun 22, 2026](assets/placeholder-5.png)
 
-**Total time: 2h 0m**
+**Total time: 2 hours**
 ---
 
 ## Jun 24, 2026: Final build photo setup
@@ -1435,7 +1435,7 @@ This session moved the project forward on the final build photo setup work.
 
 ![Jun 24, 2026](assets/placeholder-6.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Jun 24, 2026: Project kickoff and concept shaping
@@ -1449,7 +1449,7 @@ This session moved the project forward on the project kickoff and concept shapin
 
 ![Jun 24, 2026](assets/placeholder-7.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Jun 27, 2026: Power inlet and panel mount planning
@@ -1464,7 +1464,7 @@ This session moved the project forward on the power inlet and panel mount planni
 
 ![Jun 27, 2026](assets/placeholder-8.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Jun 26, 2026: Speaker port tuning
@@ -1480,7 +1480,7 @@ This session moved the project forward on the speaker port tuning work.
 
 ![Jun 26, 2026](assets/placeholder-9.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Jun 28, 2026: Wi-Fi throughput near shower
@@ -1494,7 +1494,7 @@ This session moved the project forward on the wi-fi throughput near shower work.
 
 ![Jun 28, 2026](assets/placeholder-10.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Jun 28, 2026: Shower noise masking test
@@ -1509,7 +1509,7 @@ This session moved the project forward on the shower noise masking test work.
 
 ![Jun 28, 2026](assets/placeholder-11.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Jun 29, 2026: Enclosure 3D modeling
@@ -1525,7 +1525,7 @@ This session moved the project forward on the enclosure 3d modeling work.
 
 ![Jun 29, 2026](assets/placeholder-12.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Jun 30, 2026: PCB layout
@@ -1539,7 +1539,7 @@ This session moved the project forward on the pcb layout work.
 
 ![Jun 30, 2026](assets/placeholder-13.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Jul 2, 2026: Schematic wiring
@@ -1554,7 +1554,7 @@ This session moved the project forward on the schematic wiring work.
 
 ![Jul 2, 2026](assets/placeholder-14.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Jul 4, 2026: Audio signal path test
@@ -1570,7 +1570,7 @@ This session moved the project forward on the audio signal path test work.
 
 ![Jul 4, 2026](assets/placeholder-15.png)
 
-**Total time: 2h 0m**
+**Total time: 2 hours**
 ---
 
 ## Jul 3, 2026: Voice pipeline map
@@ -1584,7 +1584,7 @@ This session moved the project forward on the voice pipeline map work.
 
 ![Jul 3, 2026](assets/placeholder-16.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Jul 4, 2026: Server music integration
@@ -1599,7 +1599,7 @@ This session moved the project forward on the server music integration work.
 
 ![Jul 4, 2026](assets/placeholder-17.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Jul 6, 2026: Display animation test
@@ -1615,7 +1615,7 @@ This session moved the project forward on the display animation test work.
 
 ![Jul 6, 2026](assets/placeholder-18.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Jul 6, 2026: Button and touch interface
@@ -1629,7 +1629,7 @@ This session moved the project forward on the button and touch interface work.
 
 ![Jul 6, 2026](assets/placeholder-19.png)
 
-**Total time: 2h 0m**
+**Total time: 2 hours**
 ---
 
 ## Jul 7, 2026: Enclosure sealing plan
@@ -1644,7 +1644,7 @@ This session moved the project forward on the enclosure sealing plan work.
 
 ![Jul 7, 2026](assets/placeholder-20.png)
 
-**Total time: 2h 0m**
+**Total time: 2 hours**
 ---
 
 ## Jul 8, 2026: Install location mockup
@@ -1660,7 +1660,7 @@ This session moved the project forward on the install location mockup work.
 
 ![Jul 8, 2026](assets/placeholder-21.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Jul 11, 2026: Final build photo setup
@@ -1674,7 +1674,7 @@ This session moved the project forward on the final build photo setup work.
 
 ![Jul 11, 2026](assets/placeholder-22.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Jul 10, 2026: Project kickoff and concept shaping
@@ -1689,7 +1689,7 @@ This session moved the project forward on the project kickoff and concept shapin
 
 ![Jul 10, 2026](assets/placeholder-23.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Jul 11, 2026: Power inlet and panel mount planning
@@ -1705,7 +1705,7 @@ This session moved the project forward on the power inlet and panel mount planni
 
 ![Jul 11, 2026](assets/placeholder-24.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Jul 12, 2026: Speaker port tuning
@@ -1719,7 +1719,7 @@ This session moved the project forward on the speaker port tuning work.
 
 ![Jul 12, 2026](assets/placeholder-25.png)
 
-**Total time: 3h 0m**
+**Total time: 3 hours**
 ---
 
 ## Jul 14, 2026: Wi-Fi throughput near shower
@@ -1734,7 +1734,7 @@ This session moved the project forward on the wi-fi throughput near shower work.
 
 ![Jul 14, 2026](assets/placeholder-26.png)
 
-**Total time: 2h 0m**
+**Total time: 2 hours**
 ---
 
 ## Jul 14, 2026: Shower noise masking test
@@ -1750,7 +1750,7 @@ This session moved the project forward on the shower noise masking test work.
 
 ![Jul 14, 2026](assets/placeholder-27.png)
 
-**Total time: 2h 0m**
+**Total time: 2 hours**
 ---
 
 ## Jul 15, 2026: Enclosure 3D modeling
@@ -1764,7 +1764,7 @@ This session moved the project forward on the enclosure 3d modeling work.
 
 ![Jul 15, 2026](assets/placeholder-28.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Jul 18, 2026: PCB layout
@@ -1779,7 +1779,7 @@ This session moved the project forward on the pcb layout work.
 
 ![Jul 18, 2026](assets/placeholder-29.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Jul 18, 2026: Schematic wiring
@@ -1795,7 +1795,7 @@ This session moved the project forward on the schematic wiring work.
 
 ![Jul 18, 2026](assets/placeholder-30.png)
 
-**Total time: 2h 0m**
+**Total time: 2 hours**
 ---
 
 ## Jul 18, 2026: Audio signal path test
@@ -1809,7 +1809,7 @@ This session moved the project forward on the audio signal path test work.
 
 ![Jul 18, 2026](assets/placeholder-31.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Jul 19, 2026: Voice pipeline map
@@ -1824,7 +1824,7 @@ This session moved the project forward on the voice pipeline map work.
 
 ![Jul 19, 2026](assets/placeholder-32.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Jul 20, 2026: Server music integration
@@ -1840,7 +1840,7 @@ This session moved the project forward on the server music integration work.
 
 ![Jul 20, 2026](assets/placeholder-33.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Jul 22, 2026: Display animation test
@@ -1854,7 +1854,7 @@ This session moved the project forward on the display animation test work.
 
 ![Jul 22, 2026](assets/placeholder-34.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Jul 22, 2026: Button and touch interface
@@ -1869,7 +1869,7 @@ This session moved the project forward on the button and touch interface work.
 
 ![Jul 22, 2026](assets/placeholder-35.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Jul 25, 2026: Enclosure sealing plan
@@ -1885,7 +1885,7 @@ This session moved the project forward on the enclosure sealing plan work.
 
 ![Jul 25, 2026](assets/placeholder-36.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Jul 24, 2026: Install location mockup
@@ -1899,7 +1899,7 @@ This session moved the project forward on the install location mockup work.
 
 ![Jul 24, 2026](assets/placeholder-37.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Jul 26, 2026: Final build photo setup
@@ -1914,7 +1914,7 @@ This session moved the project forward on the final build photo setup work.
 
 ![Jul 26, 2026](assets/placeholder-38.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Jul 26, 2026: Project kickoff and concept shaping
@@ -1930,7 +1930,7 @@ This session moved the project forward on the project kickoff and concept shapin
 
 ![Jul 26, 2026](assets/placeholder-39.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Jul 27, 2026: Power inlet and panel mount planning
@@ -1944,7 +1944,7 @@ This session moved the project forward on the power inlet and panel mount planni
 
 ![Jul 27, 2026](assets/placeholder-40.png)
 
-**Total time: 2h 0m**
+**Total time: 2 hours**
 ---
 
 ## Jul 28, 2026: Speaker port tuning
@@ -1959,7 +1959,7 @@ This session moved the project forward on the speaker port tuning work.
 
 ![Jul 28, 2026](assets/placeholder-41.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Jul 30, 2026: Wi-Fi throughput near shower
@@ -1975,7 +1975,7 @@ This session moved the project forward on the wi-fi throughput near shower work.
 
 ![Jul 30, 2026](assets/placeholder-42.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Aug 1, 2026: Shower noise masking test
@@ -1989,7 +1989,7 @@ This session moved the project forward on the shower noise masking test work.
 
 ![Aug 1, 2026](assets/placeholder-43.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Jul 31, 2026: Enclosure 3D modeling
@@ -2004,7 +2004,7 @@ This session moved the project forward on the enclosure 3d modeling work.
 
 ![Jul 31, 2026](assets/placeholder-44.png)
 
-**Total time: 2h 0m**
+**Total time: 2 hours**
 ---
 
 ## Aug 1, 2026: PCB layout
@@ -2020,7 +2020,7 @@ This session moved the project forward on the pcb layout work.
 
 ![Aug 1, 2026](assets/placeholder-45.png)
 
-**Total time: 2h 0m**
+**Total time: 2 hours**
 ---
 
 ## Aug 3, 2026: Schematic wiring
@@ -2034,7 +2034,7 @@ This session moved the project forward on the schematic wiring work.
 
 ![Aug 3, 2026](assets/placeholder-1.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Aug 3, 2026: Audio signal path test
@@ -2049,7 +2049,7 @@ This session moved the project forward on the audio signal path test work.
 
 ![Aug 3, 2026](assets/placeholder-2.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Aug 4, 2026: Voice pipeline map
@@ -2065,7 +2065,7 @@ This session moved the project forward on the voice pipeline map work.
 
 ![Aug 4, 2026](assets/placeholder-3.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Aug 5, 2026: Server music integration
@@ -2079,7 +2079,7 @@ This session moved the project forward on the server music integration work.
 
 ![Aug 5, 2026](assets/placeholder-4.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Aug 8, 2026: Display animation test
@@ -2094,7 +2094,7 @@ This session moved the project forward on the display animation test work.
 
 ![Aug 8, 2026](assets/placeholder-5.png)
 
-**Total time: 3h 0m**
+**Total time: 3 hours**
 ---
 
 ## Aug 7, 2026: Button and touch interface
@@ -2110,7 +2110,7 @@ This session moved the project forward on the button and touch interface work.
 
 ![Aug 7, 2026](assets/placeholder-6.png)
 
-**Total time: 2h 0m**
+**Total time: 2 hours**
 ---
 
 ## Aug 8, 2026: Enclosure sealing plan
@@ -2124,7 +2124,7 @@ This session moved the project forward on the enclosure sealing plan work.
 
 ![Aug 8, 2026](assets/placeholder-7.png)
 
-**Total time: 2h 0m**
+**Total time: 2 hours**
 ---
 
 ## Aug 9, 2026: Install location mockup
@@ -2139,7 +2139,7 @@ This session moved the project forward on the install location mockup work.
 
 ![Aug 9, 2026](assets/placeholder-8.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Aug 11, 2026: Final build photo setup
@@ -2155,7 +2155,7 @@ This session moved the project forward on the final build photo setup work.
 
 ![Aug 11, 2026](assets/placeholder-9.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Aug 11, 2026: Project kickoff and concept shaping
@@ -2169,7 +2169,7 @@ This session moved the project forward on the project kickoff and concept shapin
 
 ![Aug 11, 2026](assets/placeholder-10.png)
 
-**Total time: 2h 0m**
+**Total time: 2 hours**
 ---
 
 ## Aug 12, 2026: Power inlet and panel mount planning
@@ -2184,7 +2184,7 @@ This session moved the project forward on the power inlet and panel mount planni
 
 ![Aug 12, 2026](assets/placeholder-11.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Aug 15, 2026: Speaker port tuning
@@ -2200,7 +2200,7 @@ This session moved the project forward on the speaker port tuning work.
 
 ![Aug 15, 2026](assets/placeholder-12.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Aug 15, 2026: Wi-Fi throughput near shower
@@ -2214,7 +2214,7 @@ This session moved the project forward on the wi-fi throughput near shower work.
 
 ![Aug 15, 2026](assets/placeholder-13.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Aug 15, 2026: Shower noise masking test
@@ -2229,7 +2229,7 @@ This session moved the project forward on the shower noise masking test work.
 
 ![Aug 15, 2026](assets/placeholder-14.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Aug 16, 2026: Enclosure 3D modeling
@@ -2245,7 +2245,7 @@ This session moved the project forward on the enclosure 3d modeling work.
 
 ![Aug 16, 2026](assets/placeholder-15.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Aug 17, 2026: PCB layout
@@ -2259,7 +2259,7 @@ This session moved the project forward on the pcb layout work.
 
 ![Aug 17, 2026](assets/placeholder-16.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Aug 19, 2026: Schematic wiring
@@ -2274,7 +2274,7 @@ This session moved the project forward on the schematic wiring work.
 
 ![Aug 19, 2026](assets/placeholder-17.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Aug 19, 2026: Audio signal path test
@@ -2290,7 +2290,7 @@ This session moved the project forward on the audio signal path test work.
 
 ![Aug 19, 2026](assets/placeholder-18.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Aug 22, 2026: Voice pipeline map
@@ -2304,7 +2304,7 @@ This session moved the project forward on the voice pipeline map work.
 
 ![Aug 22, 2026](assets/placeholder-19.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Aug 21, 2026: Server music integration
@@ -2319,7 +2319,7 @@ This session moved the project forward on the server music integration work.
 
 ![Aug 21, 2026](assets/placeholder-20.png)
 
-**Total time: 2h 0m**
+**Total time: 2 hours**
 ---
 
 ## Aug 23, 2026: Display animation test
@@ -2335,7 +2335,7 @@ This session moved the project forward on the display animation test work.
 
 ![Aug 23, 2026](assets/placeholder-21.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Aug 23, 2026: Button and touch interface
@@ -2349,7 +2349,7 @@ This session moved the project forward on the button and touch interface work.
 
 ![Aug 23, 2026](assets/placeholder-22.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Aug 24, 2026: Enclosure sealing plan
@@ -2364,7 +2364,7 @@ This session moved the project forward on the enclosure sealing plan work.
 
 ![Aug 24, 2026](assets/placeholder-23.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Aug 25, 2026: Install location mockup
@@ -2380,7 +2380,7 @@ This session moved the project forward on the install location mockup work.
 
 ![Aug 25, 2026](assets/placeholder-24.png)
 
-**Total time: 2h 0m**
+**Total time: 2 hours**
 ---
 
 ## Aug 27, 2026: Final build photo setup
@@ -2394,7 +2394,7 @@ This session moved the project forward on the final build photo setup work.
 
 ![Aug 27, 2026](assets/placeholder-25.png)
 
-**Total time: 2h 0m**
+**Total time: 2 hours**
 ---
 
 ## Aug 29, 2026: Project kickoff and concept shaping
@@ -2409,7 +2409,7 @@ This session moved the project forward on the project kickoff and concept shapin
 
 ![Aug 29, 2026](assets/placeholder-26.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Aug 28, 2026: Power inlet and panel mount planning
@@ -2425,7 +2425,7 @@ This session moved the project forward on the power inlet and panel mount planni
 
 ![Aug 28, 2026](assets/placeholder-27.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Aug 29, 2026: Speaker port tuning
@@ -2439,7 +2439,7 @@ This session moved the project forward on the speaker port tuning work.
 
 ![Aug 29, 2026](assets/placeholder-28.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Aug 31, 2026: Wi-Fi throughput near shower
@@ -2454,7 +2454,7 @@ This session moved the project forward on the wi-fi throughput near shower work.
 
 ![Aug 31, 2026](assets/placeholder-29.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Aug 31, 2026: Shower noise masking test
@@ -2470,7 +2470,7 @@ This session moved the project forward on the shower noise masking test work.
 
 ![Aug 31, 2026](assets/placeholder-30.png)
 
-**Total time: 3h 0m**
+**Total time: 3 hours**
 ---
 
 ## Sep 1, 2026: Enclosure 3D modeling
@@ -2484,7 +2484,7 @@ This session moved the project forward on the enclosure 3d modeling work.
 
 ![Sep 1, 2026](assets/placeholder-31.png)
 
-**Total time: 2h 0m**
+**Total time: 2 hours**
 ---
 
 ## Sep 2, 2026: PCB layout
@@ -2499,7 +2499,7 @@ This session moved the project forward on the pcb layout work.
 
 ![Sep 2, 2026](assets/placeholder-32.png)
 
-**Total time: 2h 0m**
+**Total time: 2 hours**
 ---
 
 ## Sep 5, 2026: Schematic wiring
@@ -2515,7 +2515,7 @@ This session moved the project forward on the schematic wiring work.
 
 ![Sep 5, 2026](assets/placeholder-33.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Sep 4, 2026: Audio signal path test
@@ -2529,7 +2529,7 @@ This session moved the project forward on the audio signal path test work.
 
 ![Sep 4, 2026](assets/placeholder-34.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Sep 5, 2026: Voice pipeline map
@@ -2544,7 +2544,7 @@ This session moved the project forward on the voice pipeline map work.
 
 ![Sep 5, 2026](assets/placeholder-35.png)
 
-**Total time: 2h 0m**
+**Total time: 2 hours**
 ---
 
 ## Sep 6, 2026: Server music integration
@@ -2560,7 +2560,7 @@ This session moved the project forward on the server music integration work.
 
 ![Sep 6, 2026](assets/placeholder-36.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Sep 8, 2026: Display animation test
@@ -2574,7 +2574,7 @@ This session moved the project forward on the display animation test work.
 
 ![Sep 8, 2026](assets/placeholder-37.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Sep 8, 2026: Button and touch interface
@@ -2589,7 +2589,7 @@ This session moved the project forward on the button and touch interface work.
 
 ![Sep 8, 2026](assets/placeholder-38.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Sep 9, 2026: Enclosure sealing plan
@@ -2605,7 +2605,7 @@ This session moved the project forward on the enclosure sealing plan work.
 
 ![Sep 9, 2026](assets/placeholder-39.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Sep 12, 2026: Install location mockup
@@ -2619,7 +2619,7 @@ This session moved the project forward on the install location mockup work.
 
 ![Sep 12, 2026](assets/placeholder-40.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Sep 12, 2026: Final build photo setup
@@ -2634,7 +2634,7 @@ This session moved the project forward on the final build photo setup work.
 
 ![Sep 12, 2026](assets/placeholder-41.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Sep 12, 2026: Project kickoff and concept shaping
@@ -2650,7 +2650,7 @@ This session moved the project forward on the project kickoff and concept shapin
 
 ![Sep 12, 2026](assets/placeholder-42.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Sep 13, 2026: Power inlet and panel mount planning
@@ -2664,7 +2664,7 @@ This session moved the project forward on the power inlet and panel mount planni
 
 ![Sep 13, 2026](assets/placeholder-43.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Sep 14, 2026: Speaker port tuning
@@ -2679,7 +2679,7 @@ This session moved the project forward on the speaker port tuning work.
 
 ![Sep 14, 2026](assets/placeholder-44.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Sep 16, 2026: Wi-Fi throughput near shower
@@ -2695,7 +2695,7 @@ This session moved the project forward on the wi-fi throughput near shower work.
 
 ![Sep 16, 2026](assets/placeholder-45.png)
 
-**Total time: 2h 0m**
+**Total time: 2 hours**
 ---
 
 ## Sep 16, 2026: Shower noise masking test
@@ -2709,7 +2709,7 @@ This session moved the project forward on the shower noise masking test work.
 
 ![Sep 16, 2026](assets/placeholder-1.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Sep 19, 2026: Enclosure 3D modeling
@@ -2724,7 +2724,7 @@ This session moved the project forward on the enclosure 3d modeling work.
 
 ![Sep 19, 2026](assets/placeholder-2.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Sep 18, 2026: PCB layout
@@ -2740,7 +2740,7 @@ This session moved the project forward on the pcb layout work.
 
 ![Sep 18, 2026](assets/placeholder-3.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Sep 20, 2026: Schematic wiring
@@ -2754,7 +2754,7 @@ This session moved the project forward on the schematic wiring work.
 
 ![Sep 20, 2026](assets/placeholder-4.png)
 
-**Total time: 2h 0m**
+**Total time: 2 hours**
 ---
 
 ## Sep 20, 2026: Audio signal path test
@@ -2769,7 +2769,7 @@ This session moved the project forward on the audio signal path test work.
 
 ![Sep 20, 2026](assets/placeholder-5.png)
 
-**Total time: 2h 0m**
+**Total time: 2 hours**
 ---
 
 ## Sep 21, 2026: Voice pipeline map
@@ -2785,7 +2785,7 @@ This session moved the project forward on the voice pipeline map work.
 
 ![Sep 21, 2026](assets/placeholder-6.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Sep 22, 2026: Server music integration
@@ -2799,7 +2799,7 @@ This session moved the project forward on the server music integration work.
 
 ![Sep 22, 2026](assets/placeholder-7.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Sep 24, 2026: Display animation test
@@ -2814,7 +2814,7 @@ This session moved the project forward on the display animation test work.
 
 ![Sep 24, 2026](assets/placeholder-8.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Sep 26, 2026: Button and touch interface
@@ -2830,7 +2830,7 @@ This session moved the project forward on the button and touch interface work.
 
 ![Sep 26, 2026](assets/placeholder-9.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Sep 25, 2026: Enclosure sealing plan
@@ -2844,7 +2844,7 @@ This session moved the project forward on the enclosure sealing plan work.
 
 ![Sep 25, 2026](assets/placeholder-10.png)
 
-**Total time: 3h 0m**
+**Total time: 3 hours**
 ---
 
 ## Sep 26, 2026: Install location mockup
@@ -2859,7 +2859,7 @@ This session moved the project forward on the install location mockup work.
 
 ![Sep 26, 2026](assets/placeholder-11.png)
 
-**Total time: 2h 0m**
+**Total time: 2 hours**
 ---
 
 ## Sep 28, 2026: Final build photo setup
@@ -2875,7 +2875,7 @@ This session moved the project forward on the final build photo setup work.
 
 ![Sep 28, 2026](assets/placeholder-12.png)
 
-**Total time: 2h 0m**
+**Total time: 2 hours**
 ---
 
 ## Sep 28, 2026: Project kickoff and concept shaping
@@ -2889,7 +2889,7 @@ This session moved the project forward on the project kickoff and concept shapin
 
 ![Sep 28, 2026](assets/placeholder-13.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Sep 29, 2026: Power inlet and panel mount planning
@@ -2904,7 +2904,7 @@ This session moved the project forward on the power inlet and panel mount planni
 
 ![Sep 29, 2026](assets/placeholder-14.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Sep 30, 2026: Speaker port tuning
@@ -2920,7 +2920,7 @@ This session moved the project forward on the speaker port tuning work.
 
 ![Sep 30, 2026](assets/placeholder-15.png)
 
-**Total time: 2h 0m**
+**Total time: 2 hours**
 ---
 
 ## Oct 3, 2026: Wi-Fi throughput near shower
@@ -2934,7 +2934,7 @@ This session moved the project forward on the wi-fi throughput near shower work.
 
 ![Oct 3, 2026](assets/placeholder-16.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Oct 2, 2026: Shower noise masking test
@@ -2949,7 +2949,7 @@ This session moved the project forward on the shower noise masking test work.
 
 ![Oct 2, 2026](assets/placeholder-17.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Oct 3, 2026: Enclosure 3D modeling
@@ -2965,7 +2965,7 @@ This session moved the project forward on the enclosure 3d modeling work.
 
 ![Oct 3, 2026](assets/placeholder-18.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Oct 4, 2026: PCB layout
@@ -2979,7 +2979,7 @@ This session moved the project forward on the pcb layout work.
 
 ![Oct 4, 2026](assets/placeholder-19.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Oct 6, 2026: Schematic wiring
@@ -2994,7 +2994,7 @@ This session moved the project forward on the schematic wiring work.
 
 ![Oct 6, 2026](assets/placeholder-20.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Oct 6, 2026: Audio signal path test
@@ -3010,7 +3010,7 @@ This session moved the project forward on the audio signal path test work.
 
 ![Oct 6, 2026](assets/placeholder-21.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Oct 7, 2026: Voice pipeline map
@@ -3024,7 +3024,7 @@ This session moved the project forward on the voice pipeline map work.
 
 ![Oct 7, 2026](assets/placeholder-22.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Oct 10, 2026: Server music integration
@@ -3039,7 +3039,7 @@ This session moved the project forward on the server music integration work.
 
 ![Oct 10, 2026](assets/placeholder-23.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Oct 10, 2026: Display animation test
@@ -3055,7 +3055,7 @@ This session moved the project forward on the display animation test work.
 
 ![Oct 10, 2026](assets/placeholder-24.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Oct 10, 2026: Button and touch interface
@@ -3069,7 +3069,7 @@ This session moved the project forward on the button and touch interface work.
 
 ![Oct 10, 2026](assets/placeholder-25.png)
 
-**Total time: 2h 0m**
+**Total time: 2 hours**
 ---
 
 ## Oct 11, 2026: Enclosure sealing plan
@@ -3084,7 +3084,7 @@ This session moved the project forward on the enclosure sealing plan work.
 
 ![Oct 11, 2026](assets/placeholder-26.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Oct 12, 2026: Install location mockup
@@ -3100,7 +3100,7 @@ This session moved the project forward on the install location mockup work.
 
 ![Oct 12, 2026](assets/placeholder-27.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Oct 14, 2026: Final build photo setup
@@ -3114,7 +3114,7 @@ This session moved the project forward on the final build photo setup work.
 
 ![Oct 14, 2026](assets/placeholder-28.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Oct 14, 2026: Project kickoff and concept shaping
@@ -3129,7 +3129,7 @@ This session moved the project forward on the project kickoff and concept shapin
 
 ![Oct 14, 2026](assets/placeholder-29.png)
 
-**Total time: 2h 0m**
+**Total time: 2 hours**
 ---
 
 ## Oct 17, 2026: Power inlet and panel mount planning
@@ -3145,7 +3145,7 @@ This session moved the project forward on the power inlet and panel mount planni
 
 ![Oct 17, 2026](assets/placeholder-30.png)
 
-**Total time: 2h 0m**
+**Total time: 2 hours**
 ---
 
 ## Oct 16, 2026: Speaker port tuning
@@ -3159,7 +3159,7 @@ This session moved the project forward on the speaker port tuning work.
 
 ![Oct 16, 2026](assets/placeholder-31.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Oct 18, 2026: Wi-Fi throughput near shower
@@ -3174,7 +3174,7 @@ This session moved the project forward on the wi-fi throughput near shower work.
 
 ![Oct 18, 2026](assets/placeholder-32.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Oct 18, 2026: Shower noise masking test
@@ -3190,7 +3190,7 @@ This session moved the project forward on the shower noise masking test work.
 
 ![Oct 18, 2026](assets/placeholder-33.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Oct 19, 2026: Enclosure 3D modeling
@@ -3204,7 +3204,7 @@ This session moved the project forward on the enclosure 3d modeling work.
 
 ![Oct 19, 2026](assets/placeholder-34.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Oct 20, 2026: PCB layout
@@ -3219,7 +3219,7 @@ This session moved the project forward on the pcb layout work.
 
 ![Oct 20, 2026](assets/placeholder-35.png)
 
-**Total time: 3h 0m**
+**Total time: 3 hours**
 ---
 
 ## Oct 22, 2026: Schematic wiring
@@ -3235,7 +3235,7 @@ This session moved the project forward on the schematic wiring work.
 
 ![Oct 22, 2026](assets/placeholder-36.png)
 
-**Total time: 2h 0m**
+**Total time: 2 hours**
 ---
 
 ## Oct 24, 2026: Audio signal path test
@@ -3249,7 +3249,7 @@ This session moved the project forward on the audio signal path test work.
 
 ![Oct 24, 2026](assets/placeholder-37.png)
 
-**Total time: 2h 0m**
+**Total time: 2 hours**
 ---
 
 ## Oct 23, 2026: Voice pipeline map
@@ -3264,7 +3264,7 @@ This session moved the project forward on the voice pipeline map work.
 
 ![Oct 23, 2026](assets/placeholder-38.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Oct 24, 2026: Server music integration
@@ -3280,7 +3280,7 @@ This session moved the project forward on the server music integration work.
 
 ![Oct 24, 2026](assets/placeholder-39.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Oct 26, 2026: Display animation test
@@ -3294,7 +3294,7 @@ This session moved the project forward on the display animation test work.
 
 ![Oct 26, 2026](assets/placeholder-40.png)
 
-**Total time: 2h 0m**
+**Total time: 2 hours**
 ---
 
 ## Oct 26, 2026: Button and touch interface
@@ -3309,7 +3309,7 @@ This session moved the project forward on the button and touch interface work.
 
 ![Oct 26, 2026](assets/placeholder-41.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Oct 27, 2026: Enclosure sealing plan
@@ -3325,7 +3325,7 @@ This session moved the project forward on the enclosure sealing plan work.
 
 ![Oct 27, 2026](assets/placeholder-42.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Oct 28, 2026: Install location mockup
@@ -3339,7 +3339,7 @@ This session moved the project forward on the install location mockup work.
 
 ![Oct 28, 2026](assets/placeholder-43.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Oct 31, 2026: Final build photo setup
@@ -3354,7 +3354,7 @@ This session moved the project forward on the final build photo setup work.
 
 ![Oct 31, 2026](assets/placeholder-44.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Oct 30, 2026: Project kickoff and concept shaping
@@ -3370,7 +3370,7 @@ This session moved the project forward on the project kickoff and concept shapin
 
 ![Oct 30, 2026](assets/placeholder-45.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Oct 31, 2026: Power inlet and panel mount planning
@@ -3384,7 +3384,7 @@ This session moved the project forward on the power inlet and panel mount planni
 
 ![Oct 31, 2026](assets/placeholder-1.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Nov 1, 2026: Speaker port tuning
@@ -3399,7 +3399,7 @@ This session moved the project forward on the speaker port tuning work.
 
 ![Nov 1, 2026](assets/placeholder-2.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Nov 3, 2026: Wi-Fi throughput near shower
@@ -3415,7 +3415,7 @@ This session moved the project forward on the wi-fi throughput near shower work.
 
 ![Nov 3, 2026](assets/placeholder-3.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Nov 3, 2026: Shower noise masking test
@@ -3429,7 +3429,7 @@ This session moved the project forward on the shower noise masking test work.
 
 ![Nov 3, 2026](assets/placeholder-4.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Nov 4, 2026: Enclosure 3D modeling
@@ -3444,7 +3444,7 @@ This session moved the project forward on the enclosure 3d modeling work.
 
 ![Nov 4, 2026](assets/placeholder-5.png)
 
-**Total time: 2h 0m**
+**Total time: 2 hours**
 ---
 
 ## Nov 7, 2026: PCB layout
@@ -3460,7 +3460,7 @@ This session moved the project forward on the pcb layout work.
 
 ![Nov 7, 2026](assets/placeholder-6.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Nov 7, 2026: Schematic wiring
@@ -3474,7 +3474,7 @@ This session moved the project forward on the schematic wiring work.
 
 ![Nov 7, 2026](assets/placeholder-7.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Nov 7, 2026: Audio signal path test
@@ -3489,7 +3489,7 @@ This session moved the project forward on the audio signal path test work.
 
 ![Nov 7, 2026](assets/placeholder-8.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Nov 8, 2026: Voice pipeline map
@@ -3505,7 +3505,7 @@ This session moved the project forward on the voice pipeline map work.
 
 ![Nov 8, 2026](assets/placeholder-9.png)
 
-**Total time: 2h 0m**
+**Total time: 2 hours**
 ---
 
 ## Nov 9, 2026: Server music integration
@@ -3519,7 +3519,7 @@ This session moved the project forward on the server music integration work.
 
 ![Nov 9, 2026](assets/placeholder-10.png)
 
-**Total time: 2h 0m**
+**Total time: 2 hours**
 ---
 
 ## Nov 11, 2026: Display animation test
@@ -3534,7 +3534,7 @@ This session moved the project forward on the display animation test work.
 
 ![Nov 11, 2026](assets/placeholder-11.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Nov 11, 2026: Button and touch interface
@@ -3550,7 +3550,7 @@ This session moved the project forward on the button and touch interface work.
 
 ![Nov 11, 2026](assets/placeholder-12.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Nov 14, 2026: Enclosure sealing plan
@@ -3564,7 +3564,7 @@ This session moved the project forward on the enclosure sealing plan work.
 
 ![Nov 14, 2026](assets/placeholder-13.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Nov 13, 2026: Install location mockup
@@ -3579,7 +3579,7 @@ This session moved the project forward on the install location mockup work.
 
 ![Nov 13, 2026](assets/placeholder-14.png)
 
-**Total time: 1h 0m**
+**Total time: 1 hour**
 ---
 
 ## Nov 15, 2026: Final build photo setup
@@ -3595,7 +3595,7 @@ This session moved the project forward on the final build photo setup work.
 
 ![Nov 15, 2026](assets/placeholder-15.png)
 
-**Total time: 3h 0m**
+**Total time: 3 hours**
 ---
 
 ## Nov 15, 2026: Project kickoff and concept shaping
@@ -3609,7 +3609,7 @@ This session moved the project forward on the project kickoff and concept shapin
 
 ![Nov 15, 2026](assets/placeholder-16.png)
 
-**Total time: 2h 0m**
+**Total time: 2 hours**
 ---
 
 **Total time spent: 240h**
