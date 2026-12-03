@@ -33,9 +33,9 @@ Each entry must include a parseable time log line:
 **Total time: 1 hours**
 ```
 
-- Use the format `**Total time: Xh 0m**` (e.g., `**Total time: 2h 0m**`, `**Total time: 1h 30m**`, `**Total time: 3h**`)
+- Use the format `**Total time: 1 hours**` (e.g., `**Total time: 2 hours**`, `**Total time: 1h 30m**`, `**Total time: 3 hours**`)
 - This is the per-entry time log
-- The project also includes a global footer: `**Total time spent: 2h**` at the very end of JOURNAL.md
+- The project also includes a global footer: `**Total time spent: 2 hours**` at the very end of JOURNAL.md
 
 ### Work Done
 
@@ -71,7 +71,7 @@ This adds time because the first day is mostly trying to make the thing feel rea
 
 ![March 20, 2026](assets/placeholder-1.png)
 
-**Total time: 3h**
+**Total time: 3 hours**
 
 ---
 
@@ -90,7 +90,7 @@ This adds time because the first architecture pass is where a lot of later rewor
 
 ![Block diagram sketch](assets/placeholder-2.png)
 
-**Total time: 2h 0m**
+**Total time: 2 hours**
 ```
 
 ## Guidelines
@@ -98,7 +98,7 @@ This adds time because the first architecture pass is where a lot of later rewor
 - **One entry per day** (or per meaningful progress milestone)
 - **Entries are chronological** - oldest at top, newest at bottom (or vice versa, but consistent)
 - **Each entry must have**: a header, work done, an image, a time log line, and a `---` separator
-- **Time format**: `**Total time: Xh 0m**` or `**Total time: Xh**` (whole hours) or `**Total time: Xh Ym**` (hours and minutes)
-- **Global footer**: Add `**Total time spent: 2h**` at the very end of the file after all entries
+- **Time format**: `**Total time: 1 hours**` or `**Total time: 1 hours**` (whole hours) or `**Total time: 1 hours**` (hours and minutes)
+- **Global footer**: Add `**Total time spent: 2 hours**` at the very end of the file after all entries
 - **Images**: Must reference `assets/` directory files that actually exist
 - **Keep entries concise** but descriptive enough to tell the project's story
